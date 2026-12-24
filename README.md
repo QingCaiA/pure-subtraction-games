@@ -1,5 +1,7 @@
 # Pure outcome periods in subtraction games
 
+**Literature update · 24 December 2026.** [Low, Theorem 1.1](https://arxiv.org/abs/2612.36820v1), subsequently proved equality of eventual outcome and Grundy periods for ordinary games with at most three moves, even with a transient. The boundary 13 here concerns the least win/loss period starting at heap zero that can hide a longer Grundy period. The number of moves is a separate parameter.
+
 [中文说明](CHINESE.md) · [Proof and Lean declarations](PROOF.md) · [Origins and priority review](PRIORITY.md) · [Kernel transcript](verification.txt)
 
 **13 is the smallest pure win/loss period that can hide a longer nim-sequence.** For every integer $k\ge 2$, the six moves

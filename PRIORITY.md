@@ -1,5 +1,7 @@
 # Origins, comparison and search limits
 
+**Literature update · 24 December 2026.** [Low, Theorem 1.1](https://arxiv.org/abs/2612.36820v1), subsequently proved equality of eventual outcome and Grundy periods for ordinary games with at most three moves, even with a transient. The boundary 13 here concerns the least win/loss period starting at heap zero that can hide a longer Grundy period. The number of moves is a separate parameter.
+
 Review date **12 December 2026**. The claim-by-claim review followed compilation of the mathematics. It included a further literature and code search and a fresh Lean kernel replay after a source-only rebuild. Negative search results are provisional. This is not a claim of priority.
 
 ## Which question is old?

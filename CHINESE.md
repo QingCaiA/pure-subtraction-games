@@ -1,5 +1,7 @@
 # 减法博弈中，胜负序列最早能在哪个周期隐藏更长的规律？
 
+**2026 年 12 月 24 日文献补注**　Low 证明普通规则至多三个步长时两种最终周期相等，允许正前周期。本项的 13 是从零起纯胜负周期能够隐藏更长 Grundy 周期的最小值。 [来源与原文](README.md)
+
 **答案是 13。** 这里要求胜负序列从堆大小为 0 时就开始重复。允许开头先出现一段例外时，答案会变，参见[之前的研究](https://github.com/QingCaiA/subtraction-periods/tree/a4619c458ac35ff9f26ca593a02178d6ce481a60)。
 
 [主要定理源码](PureGame.lean) · [证明与声明对照](PROOF.md) · [选题与逐项查新](PRIORITY.md) · [内核检查记录](verification.txt)
