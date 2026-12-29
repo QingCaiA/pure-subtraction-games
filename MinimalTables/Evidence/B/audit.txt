@@ -1,0 +1,480 @@
+@[reducible] def Liu.Rule : Type :=
+Nat → Prop
+@[reducible] def Liu.Word : Type :=
+Nat → Nat
+structure Liu.SG (T : Liu.Rule) (g : Liu.Word) : Prop
+number of parameters: 2
+fields:
+  Liu.SG.pos : ∀ ⦃d : Nat⦄, T d → 0 < d
+  Liu.SG.avoid : ∀ ⦃d : Nat⦄, T d → ∀ (x : Nat), g (x + d) ≠ g x
+  Liu.SG.cover : ∀ (n k : Nat), k < g n → ∃ d, T d ∧ d ≤ n ∧ g (n - d) = k
+constructor:
+  Liu.SG.mk {T : Liu.Rule} {g : Liu.Word} (pos : ∀ ⦃d : Nat⦄, T d → 0 < d)
+    (avoid : ∀ ⦃d : Nat⦄, T d → ∀ (x : Nat), g (x + d) ≠ g x)
+    (cover : ∀ (n k : Nat), k < g n → ∃ d, T d ∧ d ≤ n ∧ g (n - d) = k) : Liu.SG T g
+def Liu.Tri : Nat → Nat → Nat → Liu.Rule :=
+fun a b c d => d = a ∨ d = b ∨ d = c
+def Liu.Period : Liu.Word → Nat → Prop :=
+fun g p => ∀ (n : Nat), g (n + p) = g n
+def Liu.Pure : Liu.Word → Prop :=
+fun g => ∃ p, 0 < p ∧ Liu.Period g p
+def Liu.Sub : Liu.Rule → Liu.Rule → Prop :=
+fun U T => ∀ ⦃d : Nat⦄, U d → T d
+def Liu.Tab : List Nat → Liu.Rule :=
+fun l x => x ∈ l
+def Liu.AtMost : Nat → Liu.Rule → Prop :=
+fun k U => ∃ l, l.length ≤ k ∧ Liu.Sub U (Liu.Tab l)
+def Liu.Minimal : Liu.Rule → Liu.Word → Prop :=
+fun T g => Liu.SG T g ∧ ∀ (U : Liu.Rule), Liu.Sub U T → Liu.SG U g → Liu.Sub T U
+def Liu.Shortest3 : Liu.Word → Prop :=
+fun g => (∃ a b c, 0 < a ∧ a < b ∧ b < c ∧ Liu.SG (Liu.Tri a b c) g) ∧ ∀ (T : Liu.Rule), Liu.SG T g → ¬Liu.AtMost 2 T
+def Liu.Grid : Nat → Nat → Prop :=
+fun a x => 2 * a ∣ x
+def Liu.Low : Nat → Nat → Prop :=
+fun a n => ∃ x, Liu.Grid a x ∧ x ≤ n ∧ n < x + a
+structure Liu.Setup (a b c : Nat) (g : Liu.Word) (T : Liu.Rule) : Prop
+number of parameters: 5
+fields:
+  Liu.Setup.pa : 0 < a
+  Liu.Setup.ab : a < b
+  Liu.Setup.bc : b < c
+  Liu.Setup.s : Liu.SG (Liu.Tri a b c) g
+  Liu.Setup.u : Liu.SG T g
+constructor:
+  Liu.Setup.mk {a b c : Nat} {g : Liu.Word} {T : Liu.Rule} (pa : 0 < a) (ab : a < b) (bc : b < c)
+    (s : Liu.SG (Liu.Tri a b c) g) (u : Liu.SG T g) : Liu.Setup a b c g T
+structure Liu.Band (a b c B L : Nat) (g : Liu.Word) : Prop
+number of parameters: 6
+fields:
+  Liu.Band.pa : 0 < a
+  Liu.Band.ab : a < b
+  Liu.Band.bc : b < c
+  Liu.Band.grid : Liu.Grid a B
+  Liu.Band.len : B = L + a
+  Liu.Band.big : a ≤ L
+  Liu.Band.bl : L < b
+  Liu.Band.br : b ≤ B
+  Liu.Band.cl : B < c
+  Liu.Band.cr : c ≤ b + a
+  Liu.Band.side : L = a ∨ c = b + a
+  Liu.Band.per : Liu.Period g (c + L)
+  Liu.Band.s : Liu.SG (Liu.Tri a b c) g
+constructor:
+  Liu.Band.mk {a b c B L : Nat} {g : Liu.Word} (pa : 0 < a) (ab : a < b) (bc : b < c) (grid : Liu.Grid a B)
+    (len : B = L + a) (big : a ≤ L) (bl : L < b) (br : b ≤ B) (cl : B < c) (cr : c ≤ b + a) (side : L = a ∨ c = b + a)
+    (per : Liu.Period g (c + L)) (s : Liu.SG (Liu.Tri a b c) g) : Liu.Band a b c B L g
+def Liu.Touch : Nat → Nat → Nat → Nat → Prop :=
+fun a B n d => ∃ j, Liu.Grid a j ∧ j < B ∧ d + j ≤ n ∧ n < d + j + a
+def Liu.Pack : Nat → Nat → Nat → Nat → Liu.Rule → Prop :=
+fun a c B L T => ∃ U, Liu.Sub U T ∧ Liu.AtMost 5 U ∧ U a ∧ ∀ (n : Nat), L ≤ n → n < c + L → ∃ d, U d ∧ Liu.Touch a B n d
+def Liu.Five : Nat → Nat → Nat → Nat → Nat → Liu.Rule :=
+fun a l x y h d => d = a ∨ d = l ∨ d = x ∨ d = y ∨ d = h
+def Liu.AngleA : Nat → Nat → Nat → Prop :=
+fun a b c => ∃ k, a + b ∣ k ∧ c = k + (a + b) + (b - 2 * a)
+def Liu.AngleB : Nat → Nat → Nat → Nat → Nat → Nat → Prop :=
+fun a b c l h endpt =>
+  ∃ k j r,
+    a + b ∣ k ∧ Liu.Grid a j ∧ l ≤ r ∧ r ≤ h ∧ j + r ≠ a ∧ j + r < a + b ∧ j + r ≤ endpt ∧ c = k + (a + b) + j + r
+def Liu.SmallAngleA : Nat → Nat → Nat → Prop :=
+fun a b c => ∃ k r, a + b ∣ k ∧ (r = 0 ∨ b < r) ∧ r < a + b ∧ c = k + (a + b) + r
+def Liu.SmallAngleB : Nat → Nat → Nat → Prop :=
+fun a b c => ∃ k r, a + b ∣ k ∧ r < a ∧ c = k + (a + b) + r
+def Liu.Cases : Nat → Nat → Nat → Liu.Word → Prop :=
+fun a b c g =>
+  (∃ p, 0 < p ∧ p ≤ c ∧ Liu.Period g p) ∨
+    b ≤ 2 * a ∧
+        (c ≤ a + b ∧ Liu.Period g (c + a) ∨
+          a + b < c ∧ Liu.SmallAngleA a b c ∧ Liu.Period g (c + a) ∨
+            a + b < c ∧ Liu.SmallAngleB a b c ∧ Liu.Period g (c + b)) ∨
+      (∃ B C, b = B + a ∧ Liu.Grid a B ∧ Liu.Grid a C ∧ C < c ∧ c ≤ C + 2 * a ∧ c ≠ C + a ∧ Liu.Period g (c + b)) ∨
+        (∃ B e,
+            Liu.Grid a B ∧
+              2 * a ≤ B ∧
+                b = B + a + e ∧
+                  0 < e ∧
+                    e ≤ a ∧
+                      (c = a + b ∧ Liu.Period g (c + (B + a)) ∨
+                        Liu.AngleA a b c ∧ Liu.Period g (c + a) ∨
+                          Liu.AngleB a b c e a (a + b) ∧ Liu.Period g (c + b))) ∨
+          ∃ B e,
+            Liu.Grid a B ∧
+              2 * a ≤ B ∧
+                b = B + e ∧
+                  0 < e ∧
+                    e < a ∧
+                      (c = a + b ∨
+                        Liu.AngleA a b c ∧ Liu.Period g (c + a) ∨
+                          (c ≤ b + e ∨ Liu.AngleB a b c a (a + e) (b + e)) ∧ Liu.Period g (c + b))
+def Liu.Classification : Prop :=
+∀ (a b c : Nat) (g : Liu.Word), 0 < a → a < b → b < c → Liu.SG (Liu.Tri a b c) g → Liu.Pure g → Liu.Cases a b c g
+def Liu.Rows : Nat → Nat → Nat → (Nat → Prop) → Prop :=
+fun a b c W =>
+  have r := c % (a + b);
+  have s := r % (2 * a);
+  (∃ p, 0 < p ∧ p ≤ c ∧ W p) ∨
+    b ≤ 2 * a ∧ ((r = 0 ∨ b < r) ∧ W (c + a) ∨ a + b < c ∧ r < a ∧ W (c + b)) ∨
+      2 * a < b ∧ b % (2 * a) = a ∧ c % (2 * a) ≠ a ∧ W (c + b) ∨
+        (2 * a < b ∧
+            ∃ k e,
+              Liu.Grid a k ∧
+                b = k + a + e ∧
+                  0 < e ∧
+                    e ≤ a ∧
+                      (c = a + b ∧ W (2 * b + a - e) ∨ r = b - 2 * a ∧ W (c + a) ∨ e ≤ s ∧ s ≤ a ∧ r ≠ a ∧ W (c + b))) ∨
+          2 * a < b ∧
+            ∃ k e,
+              Liu.Grid a k ∧
+                b = k + e ∧
+                  0 < e ∧
+                    e < a ∧ (c = a + b ∨ r = b - 2 * a ∧ W (c + a) ∨ a ≤ s ∧ s ≤ a + e ∧ r ≤ b + e ∧ r ≠ a ∧ W (c + b))
+def Liu.PublishedPeriods : Prop :=
+∀ (a b c : Nat) (g : Liu.Word),
+  0 < a →
+    a < b →
+      b < c →
+        Liu.SG (Liu.Tri a b c) g →
+          Liu.Pure g →
+            ∃ d A B C, 0 < d ∧ a = d * A ∧ b = d * B ∧ c = d * C ∧ Liu.Rows A B C fun p => Liu.Period g (d * p)
+def Liu.cell : Nat → Nat → Nat :=
+fun M n => (if n < M then 0 else 2) + n % 4 / 2
+def Liu.seq : Nat → Nat → Nat :=
+fun M => Liu.cyclic (2 * M - 1) (Liu.cell M)
+def Liu.shortRule : Nat → Liu.Rule :=
+fun M => Liu.Tri 2 (M - 1) (M + 1)
+def Liu.longRule : Nat → Liu.Rule :=
+fun M => Liu.Five 2 6 (M - 1) M (M + 5)
+def Liu.InRows : Liu.Word → Prop :=
+fun g => ∃ a b c, 0 < a ∧ a < b ∧ b < c ∧ Liu.SG (Liu.Tri a b c) g ∧ Liu.Rows a b c (Liu.Period g)
+def Liu.Bound : (Liu.Word → Prop) → Nat → Prop :=
+fun domain k =>
+  ∀ (g : Liu.Word) (T : Liu.Rule), domain g → Liu.Pure g → Liu.Shortest3 g → Liu.Minimal T g → Liu.AtMost k T
+def Liu.Unbounded : Prop :=
+∀ (k : Nat), ∃ g T, Liu.Pure g ∧ Liu.Shortest3 g ∧ Liu.Minimal T g ∧ ¬Liu.AtMost k T
+Liu.unique {g f : Liu.Word} {T : Liu.Rule} (s : Liu.SG T g) (t : Liu.SG T f) : g = f
+'Liu.unique' depends on axioms: [propext, Quot.sound]
+Liu.SG.block {d x y : Nat} {g : Liu.Word} {T : Liu.Rule} (s : Liu.SG T g) (h : T d) (hx : Liu.Z g x) (e : x + d = y) :
+  ¬Liu.Z g y
+'Liu.SG.block' does not depend on any axioms
+Liu.SG.down {d x y : Nat} {g : Liu.Word} {T : Liu.Rule} (s : Liu.SG T g) (h : T d) (hx : Liu.Z g x) (e : y + d = x) :
+  ¬Liu.Z g y
+'Liu.SG.down' does not depend on any axioms
+Liu.SG.win {n : Nat} {g : Liu.Word} {T : Liu.Rule} (s : Liu.SG T g) (h : ¬Liu.Z g n) :
+  ∃ d, T d ∧ d ≤ n ∧ Liu.Z g (n - d)
+'Liu.SG.win' depends on axioms: [propext, Quot.sound]
+Liu.SG.lost {n : Nat} {g : Liu.Word} {T : Liu.Rule} (s : Liu.SG T g) (h : ∀ (d : Nat), T d → d ≤ n → ¬Liu.Z g (n - d)) :
+  Liu.Z g n
+'Liu.SG.lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.shift {x y p : Nat} {g : Liu.Word} (hp : Liu.Period g p) (hx : Liu.Z g x) (h : x + p = y) : Liu.Z g y
+'Liu.shift' does not depend on any axioms
+Liu.SG.rebuild {p : Nat} {g : Liu.Word} {U T : Liu.Rule} (s : Liu.SG T g) (hp : Liu.Period g p) (pp : 0 < p)
+  (sub : Liu.Sub U T) (h : ∀ (n : Nat), n < p → ∀ (k : Nat), k < g n → ∃ d, U d ∧ d ≤ n ∧ g (n - d) = k) : Liu.SG U g
+'Liu.SG.rebuild' depends on axioms: [propext, Quot.sound]
+Liu.truncate {p : Nat} {g : Liu.Word} {T : Liu.Rule} (s : Liu.SG T g) (hp : Liu.Period g p) (pp : 0 < p) :
+  Liu.SG (fun d => T d ∧ d < p) g
+'Liu.truncate' depends on axioms: [propext, Quot.sound]
+Liu.cutoff {d p : Nat} {g : Liu.Word} {T : Liu.Rule} (s : Liu.Minimal T g) (hp : Liu.Period g p) (pp : 0 < p)
+  (hd : T d) : d < p
+'Liu.cutoff' depends on axioms: [propext, Quot.sound]
+Liu.fromSub {k : Nat} {g : Liu.Word} {U T : Liu.Rule} (s : Liu.Minimal T g) (u : Liu.SG U g) (h : Liu.Sub U T)
+  (size : Liu.AtMost k U) : Liu.AtMost k T
+'Liu.fromSub' does not depend on any axioms
+Liu.forced {a b c : Nat} {g : Liu.Word} {T : Liu.Rule} (s : Liu.Minimal T g) (u : Liu.SG (Liu.Tri a b c) g) (ha : T a)
+  (hb : T b) (hc : T c) : Liu.AtMost 5 T
+'Liu.forced' depends on axioms: [propext]
+Liu.first {a b c x : Nat} {g : Liu.Word} (s : Liu.SG (Liu.Tri a b c) g) (ab : a < b) (bc : b < c) (h : x < a) :
+  Liu.Z g x
+'Liu.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.minStep {a b c : Nat} {g : Liu.Word} {T : Liu.Rule} (s : Liu.SG (Liu.Tri a b c) g) (ab : a < b) (bc : b < c)
+  (u : Liu.SG T g) : T a
+'Liu.minStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.grid0 {a : Nat} : Liu.Grid a 0
+'Liu.grid0' depends on axioms: [propext]
+Liu.grid2 {a : Nat} : Liu.Grid a (2 * a)
+'Liu.grid2' depends on axioms: [propext]
+Liu.Grid.plus {a n x y : Nat} (h : Liu.Grid a x) (k : Liu.Grid a y) (e : x + y = n) : Liu.Grid a n
+'Liu.Grid.plus' depends on axioms: [propext]
+Liu.Grid.minus {a n x y : Nat} (h : Liu.Grid a x) (k : Liu.Grid a y) (e : x - y = n) : Liu.Grid a n
+'Liu.Grid.minus' depends on axioms: [propext]
+Liu.Grid.gap {a x y : Nat} (h : Liu.Grid a x) (k : Liu.Grid a y) (e : x < y) : x + 2 * a ≤ y
+'Liu.Grid.gap' depends on axioms: [propext, Quot.sound]
+Liu.Grid.order {a x y : Nat} (h : Liu.Grid a x) (k : Liu.Grid a y) (e : x < y + 2 * a) : x ≤ y
+'Liu.Grid.order' depends on axioms: [propext, Quot.sound]
+Liu.splitGrid {a : Nat} (pa : 0 < a) (n : Nat) : ∃ x, Liu.Grid a x ∧ x ≤ n ∧ n < x + 2 * a
+'Liu.splitGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.low_iff {a n x : Nat} (h : Liu.Grid a x) (l : x ≤ n) (r : n < x + 2 * a) : Liu.Low a n ↔ n < x + a
+'Liu.low_iff' depends on axioms: [propext, Quot.sound]
+Liu.alt {a n x : Nat} (h : Liu.Grid a x) (l : x + a ≤ n) (r : n < x + 2 * a) : ¬Liu.Low a n
+'Liu.alt' depends on axioms: [propext, Quot.sound]
+Liu.toggle {a n : Nat} (pa : 0 < a) (l : a ≤ n) : Liu.Low a n ↔ ¬Liu.Low a (n - a)
+'Liu.toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.early {a b c n : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hn : n < b) : Liu.Z g n ↔ Liu.Low a n
+'Liu.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.beginZ {a b c n : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hn : n < a) : Liu.Z g n
+'Liu.beginZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.beginN {a b c n : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (l : a ≤ n) (r : n < 2 * a) :
+  ¬Liu.Z g n
+'Liu.beginN' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.afterB {a b c n : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (l : b ≤ n) (r : n < b + a) :
+  ¬Liu.Z g n
+'Liu.afterB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.afterC {a b c n : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (l : c ≤ n) (r : n < c + a) :
+  ¬Liu.Z g n
+'Liu.afterC' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.atP {a b c n : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (l : a + b ≤ n) (r : n < a + b + a)
+  (lt : n < c) : Liu.Z g n
+'Liu.atP' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.hit {a b c n : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hn : ¬Liu.Z g n) :
+  ∃ d y, T d ∧ Liu.Z g y ∧ d + y = n ∧ 0 < d
+'Liu.hit' depends on axioms: [propext, Quot.sound]
+Liu.noShort {a b c d x : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hd : T d) (hz : Liu.Z g x)
+  (l : d ≤ x) (r : x < d + a) : False
+'Liu.noShort' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.oddStep {a b c d B : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hd : T d) (hd' : d < B)
+  (hB : Liu.Grid a B) (le : B < b) : ∃ i, Liu.Grid a i ∧ d = i + a
+'Liu.oddStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.oddMiss {a b c d n y B : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hd : T d) (hd' : d < B)
+  (hB : Liu.Grid a B) (le : B < b) (z : Liu.Z g y) (hy : y < b) (eq : d + y = n) (low : Liu.Low a n) : False
+'Liu.oddMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.forceEven {a b c B : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hB : Liu.Grid a B) (l : B < b)
+  (r : b < B + a) : T b
+'Liu.forceEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.forceOdd {a b c B : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hB : Liu.Grid a B) (l : B + a < b)
+  (r : b ≤ B + 2 * a) (pc : a + b < c) : T b
+'Liu.forceOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.wrap {a b c n : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hn : n < c) (le : a + b ≤ n) :
+  Liu.Z g n ↔ Liu.Z g (n - (a + b))
+'Liu.wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.cycleZ {a b c n x i : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hK : a + b ∣ i) (e : i + x = n)
+  (lt : n < c) (hx : x < b) (lx : Liu.Low a x) : Liu.Z g n
+'Liu.cycleZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.earlyZ {a b c x i : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (h : Liu.Grid a i) (l : i ≤ x)
+  (r : x < i + a) (lt : x < b) : Liu.Z g x
+'Liu.earlyZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.mirror {a b c d x p : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hp : Liu.Period g p) (hd : T d)
+  (hz : Liu.Z g x) (l : p ≤ d + x) (r : d + x < p + a) : False
+'Liu.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.forceC {a b c t : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (_tl : t < b) (zt : Liu.Z g t)
+  (lo : a + b ≤ c + t) (zb : Liu.Z g (c + t - (a + b)))
+  (tail : ∀ (d y : Nat), T d → Liu.Z g y → d + y = c + t → c ≤ y → False)
+  (firstBlock : ∀ (d y : Nat), T d → Liu.Z g y → d + y = c + t → y < b → y = t) : T c
+'Liu.forceC' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.shortTail {a b c t : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (h : t < a) (d y : Nat) (hd : T d)
+  (z : Liu.Z g y) (e : d + y = c + t) (l : c ≤ y) : False
+'Liu.shortTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.oddTail {a b c B e : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + a + e)
+  (hB : Liu.Grid a B) (he : 0 < e) (ea : e ≤ a) (lt : a + b < c) (zb : Liu.Z g (c + B - (a + b))) (d y : Nat) (hd : T d)
+  (z : Liu.Z g y) (eq : d + y = c + B) (ly : c ≤ y) : False
+'Liu.oddTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.oddCentral {a b c B e : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + a + e)
+  (hB : Liu.Grid a B) (he : 0 < e) (ea : e ≤ a) (lt : a + b < c) (hp : Liu.Period g (c + b)) (d y : Nat) (hd : T d)
+  (z : Liu.Z g y) (eq : d + y = c + B) (ly : y < b) : y = B
+'Liu.oddCentral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.evenTail {a b c B e : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + e)
+  (hB : Liu.Grid a B) (he : 0 < e) (ea : e < a) (large : a + b < c ∨ c ≤ b + e)
+  (zb : Liu.Z g (c + (B - a - 1) - (a + b))) (B2 : 2 * a ≤ B) (d y : Nat) (hd : T d) (z : Liu.Z g y)
+  (eq : d + y = c + (B - a - 1)) (ly : c ≤ y) : False
+'Liu.evenTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.evenCentral {a b c B e : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + e)
+  (hB : Liu.Grid a B) (he : 0 < e) (ea : e < a) (large : a + b + e < c ∨ c ≤ b + e) (B2 : 2 * a ≤ B)
+  (hp : Liu.Period g (c + b)) (d y : Nat) (hd : T d) (z : Liu.Z g y) (eq : d + y = c + (B - a - 1)) (ly : y < b) :
+  y = B - a - 1
+'Liu.evenCentral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.oddA {a b c B e : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + a + e)
+  (hB : Liu.Grid a B) (he : 0 < e) (ea : e ≤ a) (B2 : 2 * a ≤ B) (lt : a + b + a - e < c) (hp : Liu.Period g (c + a))
+  (zb : Liu.Z g (c + (a - 1) - (a + b))) : T c
+'Liu.oddA' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.evenA {a b c B e : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + e) (hB : Liu.Grid a B)
+  (he : 0 < e) (ea : e < a) (_B2 : 2 * a ≤ B) (lt : a + b < c) (hp : Liu.Period g (c + a))
+  (zb : Liu.Z g (c + 0 - (a + b))) : T c
+'Liu.evenA' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.smallA {a b c : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (sm : b ≤ 2 * a) (lt : a + b < c)
+  (hp : Liu.Period g (c + a)) (zb : Liu.Z g (c + (a - 1) - (a + b))) : T c
+'Liu.smallA' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.smallB {a b c : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (sm : b ≤ 2 * a) (lt : a + b < c)
+  (hp : Liu.Period g (c + b)) (zb : Liu.Z g (c + 0 - (a + b))) : T c
+'Liu.smallB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.gap_last {a b c p : Nat} {g : Liu.Word} (s : Liu.SG (Liu.Tri a b c) g) (pa : 0 < a) (ab : a < b) (bc : b < c)
+  (hp : Liu.Period g p) (lt : c < p) (hc : c = a + b) : Liu.Z g (p - c - 1)
+'Liu.gap_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.additiveEven {a b c B p e : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + e)
+  (hB : Liu.Grid a B) (he : 0 < e) (ea : e < a) (hc : c = a + b) (hp : Liu.Period g p) (lt : c < p) : T c
+'Liu.additiveEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.harmonicEarly {a b c n B : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + a)
+  (hB : Liu.Grid a B) (hn : n < c) : Liu.Z g n ↔ Liu.Low a n
+'Liu.harmonicEarly' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.runOdd {a b c d B C : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + a)
+  (hB : Liu.Grid a B) (hd : T d) (hC : Liu.Grid a C) (dl : d < C) (le : C < c) : ∃ i, Liu.Grid a i ∧ d = i + a
+'Liu.runOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.harmC {a b c B C : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + a) (hB : Liu.Grid a B)
+  (hC : Liu.Grid a C) (cl : C < c) (cr : c ≤ C + 2 * a) (ne : c ≠ C + a) (hp : Liu.Period g (c + b)) : T c
+'Liu.harmC' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.harmB {a b c B C : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + a) (hB : Liu.Grid a B)
+  (hC : Liu.Grid a C) (cl : C < c) (cr : c ≤ C + 2 * a) (ne : c ≠ C + a) (hp : Liu.Period g (c + b)) : T b
+'Liu.harmB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.oddPairB {a b c B e : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + a + e)
+  (hB : Liu.Grid a B) (he : 0 < e) (ea : e ≤ a) (angle : Liu.AngleB a b c e a (a + b)) (hp : Liu.Period g (c + b)) : T c
+'Liu.oddPairB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.oddPairA {a b c B e : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + a + e)
+  (hB : Liu.Grid a B) (he : 0 < e) (ea : e ≤ a) (B2 : 2 * a ≤ B) (angle : Liu.AngleA a b c)
+  (hp : Liu.Period g (c + a)) : T c
+'Liu.oddPairA' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.evenPairA {a b c B e : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + e)
+  (hB : Liu.Grid a B) (he : 0 < e) (ea : e < a) (B2 : 2 * a ≤ B) (angle : Liu.AngleA a b c)
+  (hp : Liu.Period g (c + a)) : T c
+'Liu.evenPairA' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.evenPairB {a b c B e : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (hb : b = B + e)
+  (hB : Liu.Grid a B) (he : 0 < e) (ea : e < a) (B2 : 2 * a ≤ B)
+  (angle : c ≤ b + e ∨ Liu.AngleB a b c a (a + e) (b + e)) (hp : Liu.Period g (c + b)) : T c
+'Liu.evenPairB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.smallPairA {a b c : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (sm : b ≤ 2 * a) (pc : a + b < c)
+  (angle : Liu.SmallAngleA a b c) (hp : Liu.Period g (c + a)) : T c
+'Liu.smallPairA' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.smallPairB {a b c : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (sm : b ≤ 2 * a) (pc : a + b < c)
+  (angle : Liu.SmallAngleB a b c) (hp : Liu.Period g (c + b)) : T c
+'Liu.smallPairB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.leftRoom {a B j : Nat} (hb : Liu.Grid a B) (hj : Liu.Grid a j) (h : j < B) : j + 2 * a ≤ B
+'Liu.leftRoom' depends on axioms: [propext, Quot.sound]
+Liu.bandLow {a b c B L n : Nat} {g : Liu.Word} (w : Liu.Band a b c B L g) (lt : n < B) : Liu.Z g n ↔ Liu.Low a n
+'Liu.bandLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.bandValue {a b c B L n : Nat} {g : Liu.Word} (w : Liu.Band a b c B L g) (lt : n < B) : g n < 2
+'Liu.bandValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.bandWin {a b c B L n : Nat} {g : Liu.Word} (w : Liu.Band a b c B L g) (ln : L ≤ n) (lt : n < c + L) : ¬Liu.Z g n
+'Liu.bandWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.touchIff {a b c B L n d : Nat} {g : Liu.Word} (w : Liu.Band a b c B L g) (hn : n < c + L) :
+  Liu.Touch a B n d ↔ d ≤ n ∧ Liu.Z g (n - d)
+'Liu.touchIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.touchAny {a b c B L n : Nat} {g : Liu.Word} {T : Liu.Rule} (w : Liu.Band a b c B L g) (s : Liu.SG T g) (ln : L ≤ n)
+  (hn : n < c + L) : ∃ d, T d ∧ Liu.Touch a B n d
+'Liu.touchAny' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.bandOne {a b c B L x : Nat} {g : Liu.Word} (w : Liu.Band a b c B L g) (z : Liu.Z g x) (l : x < B) : g (x + a) = 1
+'Liu.bandOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.fromPack {a b c B L : Nat} {g : Liu.Word} {T : Liu.Rule} (w : Liu.Band a b c B L g) (h : Liu.Minimal T g)
+  (pk : Liu.Pack a c B L T) : Liu.AtMost 5 T
+'Liu.fromPack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.leastNat (R : Liu.Rule) (ex : ∃ d, R d) : ∃ x, R x ∧ ∀ (d : Nat), R d → x ≤ d
+'Liu.leastNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.greatestNat (R : Liu.Rule) (m : Nat) (ex : ∃ d, R d ∧ d ≤ m) : ∃ x, R x ∧ x ≤ m ∧ ∀ (d : Nat), R d → d ≤ m → d ≤ x
+'Liu.greatestNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.fiveSize {a x y l h : Nat} : Liu.AtMost 5 (Liu.Five a l x y h)
+'Liu.fiveSize' depends on axioms: [propext, Quot.sound]
+Liu.makePack {a c B L x y l h : Nat} {T : Liu.Rule} (ha : T a) (hl : T l) (hx : T x) (hy : T y) (hh : T h)
+  (cov : ∀ (n : Nat), L ≤ n → n < c + L → ∃ d, Liu.Five a l x y h d ∧ Liu.Touch a B n d) : Liu.Pack a c B L T
+'Liu.makePack' depends on axioms: [propext, Quot.sound]
+Liu.residue {a b c B L d : Nat} {g : Liu.Word} {T : Liu.Rule} (w : Liu.Band a b c B L g) (s : Liu.SG T g) (hd : T d)
+  (le : d ≤ L) : ∃ j, Liu.Grid a j ∧ d = j + a
+'Liu.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.complement {a b c B L d : Nat} {g : Liu.Word} {T : Liu.Rule} (w : Liu.Band a b c B L g) (s : Liu.SG T g) (hd : T d)
+  (bound : d < c + L) (lo : c ≤ d) : ∃ j, Liu.Grid a j ∧ c + L - d = j + a
+'Liu.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.lowDom {a b c B L n d l : Nat} {g : Liu.Word} {T : Liu.Rule} (w : Liu.Band a b c B L g) (s : Liu.SG T g) (hd : T d)
+  (hl : T l) (dl : d ≤ l) (ll : l ≤ L) (ln : L ≤ n) (tch : Liu.Touch a B n d) : Liu.Touch a B n l
+'Liu.lowDom' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.highDom {a b c B L n d h : Nat} {g : Liu.Word} {T : Liu.Rule} (w : Liu.Band a b c B L g) (s : Liu.SG T g) (hd : T d)
+  (hh : T h) (dh : h ≤ d) (ch : c ≤ h) (hn : n < c + L) (tch : Liu.Touch a B n d) : Liu.Touch a B n h
+'Liu.highDom' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.thin {a b c B L x y l h : Nat} {g : Liu.Word} {T : Liu.Rule} (w : Liu.Band a b c B L g) (s : Liu.SG T g) (ha : T a)
+  (hl : T l) (ll : l ≤ L) (lm : ∀ (d : Nat), T d → d ≤ L → d ≤ l) (hh : T h) (ch : c ≤ h)
+  (hm : ∀ (d : Nat), T d → c ≤ d → h ≤ d) (hx : T x) (hy : T y) (mid : ∀ (d : Nat), T d → L < d → d < c → x ≤ d ∧ d ≤ y)
+  (xy : y ≤ x + a) : Liu.Pack a c B L T
+'Liu.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.wide {a b c B L x y h : Nat} {g : Liu.Word} {T : Liu.Rule} (w : Liu.Band a b c B L g) (s : Liu.SG T g) (ha : T a)
+  (hh : T h) (last : Liu.Touch a B (c + L - 1) h) (hx : T x) (hy : T y) (lx : L < x) (yc : y < c) (xy : x + a ≤ y)
+  (next : ∀ (d : Nat), T d → x < d → d + a > y) : Liu.Pack a c B L T
+'Liu.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.fiveBand {a b c B L : Nat} {g : Liu.Word} {T : Liu.Rule} (w : Liu.Band a b c B L g) (ms : Liu.Minimal T g) :
+  Liu.AtMost 5 T
+'Liu.fiveBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.periodLarge {a b c p : Nat} {g : Liu.Word} (s : Liu.SG (Liu.Tri a b c) g) (short : Liu.Shortest3 g)
+  (hp : Liu.Period g p) (pp : 0 < p) : c < p
+'Liu.periodLarge' depends on axioms: [propext, Quot.sound]
+Liu.tooClose {a b c : Nat} {g : Liu.Word} {T : Liu.Rule} (q : Liu.Setup a b c g T) (short : Liu.Shortest3 g)
+  (hc : c ≤ 2 * a) (hp : Liu.Period g (c + a)) : False
+'Liu.tooClose' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.reduceCases {a b c : Nat} {g : Liu.Word} {T : Liu.Rule} (pa : 0 < a) (ab : a < b) (bc : b < c)
+  (s : Liu.SG (Liu.Tri a b c) g) (short : Liu.Shortest3 g) (pureG : Liu.Pure g) (casesG : Liu.Cases a b c g)
+  (ms : Liu.Minimal T g) : Liu.AtMost 5 T
+'Liu.reduceCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.upper {g : Liu.Word} {T : Liu.Rule} (classification : Liu.Classification) (pureG : Liu.Pure g)
+  (short : Liu.Shortest3 g) (ms : Liu.Minimal T g) : Liu.AtMost 5 T
+'Liu.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.listLower {T : Liu.Rule} {k : Nat} (N : List Nat) (nd : N.Nodup) (hs : Liu.Sub (Liu.Tab N) T) (h : Liu.AtMost k T) :
+  N.length ≤ k
+'Liu.listLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.height3 {g : Liu.Word} {T : Liu.Rule} {n : Nat} (h : Liu.SG T g) (v : g n = 3) : ¬Liu.AtMost 2 T
+'Liu.height3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.cyclicPeriod (f : Liu.Word) (p : Nat) : Liu.Period (Liu.cyclic p f) p
+'Liu.cyclicPeriod' depends on axioms: [propext]
+Liu.cyclicSG {T : Liu.Rule} {p : Nat} (pp : 0 < p) (f : Liu.Word) (pos : ∀ (d : Nat), T d → 0 < d ∧ d < p)
+  (avoid : ∀ (d : Nat), T d → ∀ (x : Nat), x < p → ∀ (y : Nat), y < p → y = x + d ∨ y + p = x + d → f y ≠ f x)
+  (cover : ∀ (x : Nat), x < p → ∀ (k : Nat), k < f x → ∃ d, T d ∧ d ≤ x ∧ f (x - d) = k) : Liu.SG T (Liu.cyclic p f)
+'Liu.cyclicSG' depends on axioms: [propext, Quot.sound]
+Liu.noEqual (m : Nat) (big : 3 ≤ m) (d : Nat) (hd : Liu.shortRule (4 * m) d ∨ Liu.longRule (4 * m) d) (x : Nat)
+  (hx : x < 2 * (4 * m) - 1) (y : Nat) (hy : y < 2 * (4 * m) - 1) (eq : y = x + d ∨ y + (2 * (4 * m) - 1) = x + d) :
+  Liu.cell (4 * m) y ≠ Liu.cell (4 * m) x
+'Liu.noEqual' depends on axioms: [propext, Quot.sound]
+Liu.commonCover (m : Nat) (big : 3 ≤ m) (x : Nat) (hx : x < 2 * (4 * m) - 1) (k : Nat) (hk : k < Liu.cell (4 * m) x) :
+  2 ≤ x ∧ Liu.cell (4 * m) (x - 2) = k ∨
+    4 * m - 1 ≤ x ∧ Liu.cell (4 * m) (x - (4 * m - 1)) = k ∨
+      (4 * m + 1 ≤ x ∧ Liu.cell (4 * m) (x - (4 * m + 1)) = k) ∧
+        (6 ≤ x ∧ Liu.cell (4 * m) (x - 6) = k ∨
+          4 * m ≤ x ∧ Liu.cell (4 * m) (x - 4 * m) = k ∨ 4 * m + 5 ≤ x ∧ Liu.cell (4 * m) (x - (4 * m + 5)) = k)
+'Liu.commonCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.realizes (m : Nat) (big : 3 ≤ m) :
+  Liu.SG (Liu.shortRule (4 * m)) (Liu.seq (4 * m)) ∧ Liu.SG (Liu.longRule (4 * m)) (Liu.seq (4 * m))
+'Liu.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.seqStart {M n : Nat} (l : n < 2 * M - 1) : Liu.seq M n = Liu.cell M n
+'Liu.seqStart' depends on axioms: [propext]
+Liu.indispensable {n d : Nat} (m : Nat) (big : 3 ≤ m) (U : Liu.Rule) (sub : Liu.Sub U (Liu.longRule (4 * m)))
+  (s : Liu.SG U (Liu.seq (4 * m)))
+  (dn :
+    d = 2 ∧ n = 2 ∨
+      d = 6 ∧ n = 4 * m + 2 ∨
+        d = 4 * m - 1 ∧ n = 4 * m + 7 ∨ d = 4 * m ∧ n = 4 * m + 1 ∨ d = 4 * m + 5 ∧ n = 4 * m + 6) :
+  U d
+'Liu.indispensable' depends on axioms: [propext, Quot.sound]
+Liu.minFive (m : Nat) (big : 3 ≤ m) : Liu.Minimal (Liu.longRule (4 * m)) (Liu.seq (4 * m))
+'Liu.minFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.cardFive (m : Nat) (big : 3 ≤ m) : ¬Liu.AtMost 4 (Liu.longRule (4 * m))
+'Liu.cardFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.minThree (m : Nat) (big : 3 ≤ m) : Liu.Shortest3 (Liu.seq (4 * m))
+'Liu.minThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.exactPeriod (m : Nat) (big : 3 ≤ m) :
+  Liu.Period (Liu.seq (4 * m)) (8 * m - 1) ∧ ∀ (p : Nat), 0 < p → Liu.Period (Liu.seq (4 * m)) p → 8 * m - 1 ≤ p
+'Liu.exactPeriod' depends on axioms: [propext, Quot.sound]
+Liu.sharp (m : Nat) (big : 3 ≤ m) :
+  Liu.Pure (Liu.seq (4 * m)) ∧
+    Liu.Shortest3 (Liu.seq (4 * m)) ∧
+      Liu.Minimal (Liu.longRule (4 * m)) (Liu.seq (4 * m)) ∧
+        Liu.AtMost 5 (Liu.longRule (4 * m)) ∧ ¬Liu.AtMost 4 (Liu.longRule (4 * m))
+'Liu.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.gridScale {a k : Nat} (h : Liu.Grid a k) (d : Nat) : Liu.Grid (d * a) (d * k)
+'Liu.gridScale' depends on axioms: [propext]
+Liu.scaleRows {a b c d : Nat} {g : Liu.Word} (hd : 0 < d) (h : Liu.Rows a b c fun p => Liu.Period g (d * p)) :
+  Liu.Rows (d * a) (d * b) (d * c) (Liu.Period g)
+'Liu.scaleRows' depends on axioms: [propext]
+Liu.decompose {c p : Nat} (le : p ≤ c) (pp : 0 < p) : ∃ k, p ∣ k ∧ c = k + p + c % p
+'Liu.decompose' depends on axioms: [propext, Quot.sound]
+Liu.fromA {a b c : Nat} (pa : 0 < a) (bc : b < c) (h : c % (a + b) = b - 2 * a) : Liu.AngleA a b c
+'Liu.fromA' depends on axioms: [propext, Quot.sound]
+Liu.fromB {a b c i j k : Nat} (pa : 0 < a) (le : a + b ≤ c) (l : i ≤ c % (a + b) % (2 * a))
+  (u : c % (a + b) % (2 * a) ≤ j) (ra : c % (a + b) ≠ a) (ur : c % (a + b) ≤ k) : Liu.AngleB a b c i j k
+'Liu.fromB' depends on axioms: [propext, Quot.sound]
+Liu.casesOfRows {a b c : Nat} {g : Liu.Word} (pa : 0 < a) (bc : b < c) (h : Liu.Rows a b c (Liu.Period g)) :
+  Liu.Cases a b c g
+'Liu.casesOfRows' depends on axioms: [propext, Quot.sound]
+Liu.ofPublished (input : Liu.PublishedPeriods) : Liu.Classification
+'Liu.ofPublished' depends on axioms: [propext, Quot.sound]
+Liu.sharpRow (m : Nat) (h : 3 ≤ m) : Liu.InRows (Liu.seq (4 * m))
+'Liu.sharpRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.bestOnRows : Liu.Bound Liu.InRows 5 ∧ ¬Liu.Bound Liu.InRows 4
+'Liu.bestOnRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.arbitrarilyLong (N : Nat) :
+  ∃ g T p,
+    N < p ∧
+      Liu.Period g p ∧
+        (∀ (q : Nat), 0 < q → Liu.Period g q → p ≤ q) ∧
+          Liu.InRows g ∧ Liu.Shortest3 g ∧ Liu.Minimal T g ∧ Liu.AtMost 5 T ∧ ¬Liu.AtMost 4 T
+'Liu.arbitrarilyLong' depends on axioms: [propext, Classical.choice, Quot.sound]
+Liu.answer (published : Liu.PublishedPeriods) :
+  Liu.Bound (fun x => True) 5 ∧ ¬Liu.Bound (fun x => True) 4 ∧ ¬Liu.Unbounded
+'Liu.answer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,865 @@
+module	name	kind	axioms	sourceTheorem	replay
+Angles	Liu.AngleA	definition			primary
+Angles	Liu.AngleB	definition			primary
+Angles	Liu.SmallAngleA	definition			primary
+Angles	Liu.SmallAngleB	definition			primary
+Angles	Liu.evenPairA	theorem	Classical.choice,Quot.sound,propext	public	primary
+Angles	Liu.evenPairA._proof_1_1	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairA._proof_1_2	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairA._proof_1_3	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairA._proof_1_4	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairA._proof_1_5	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairA._proof_1_6	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB	theorem	Classical.choice,Quot.sound,propext	public	primary
+Angles	Liu.evenPairB._proof_1_1	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_10	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_11	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_12	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_13	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_14	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_15	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_16	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_17	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_18	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_19	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_2	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_20	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_3	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_4	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_5	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_6	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_7	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_8	theorem	Quot.sound,propext		primary
+Angles	Liu.evenPairB._proof_1_9	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairA	theorem	Classical.choice,Quot.sound,propext	public	primary
+Angles	Liu.oddPairA._proof_1_1	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairA._proof_1_2	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairA._proof_1_3	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairA._proof_1_4	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairA._proof_1_5	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairA._proof_1_6	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB	theorem	Classical.choice,Quot.sound,propext	public	primary
+Angles	Liu.oddPairB._proof_1_1	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_10	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_11	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_12	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_13	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_14	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_15	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_16	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_17	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_2	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_3	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_4	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_5	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_6	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_7	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_8	theorem	Quot.sound,propext		primary
+Angles	Liu.oddPairB._proof_1_9	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairA	theorem	Classical.choice,Quot.sound,propext	public	primary
+Angles	Liu.smallPairA._proof_1_1	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairA._proof_1_10	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairA._proof_1_2	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairA._proof_1_3	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairA._proof_1_4	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairA._proof_1_5	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairA._proof_1_6	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairA._proof_1_7	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairA._proof_1_8	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairA._proof_1_9	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairB	theorem	Classical.choice,Quot.sound,propext	public	primary
+Angles	Liu.smallPairB._proof_1_1	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairB._proof_1_2	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairB._proof_1_3	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairB._proof_1_4	theorem	Quot.sound,propext		primary
+Angles	Liu.smallPairB._proof_1_5	theorem	Quot.sound,propext		primary
+Answer	Liu.Bound	definition			primary
+Answer	Liu.InRows	definition			primary
+Answer	Liu.Unbounded	definition			primary
+Answer	Liu.answer	theorem	Classical.choice,Quot.sound,propext	public	primary
+Answer	Liu.arbitrarilyLong	theorem	Classical.choice,Quot.sound,propext	public	primary
+Answer	Liu.arbitrarilyLong._proof_1_1	theorem	Quot.sound,propext		primary
+Answer	Liu.arbitrarilyLong._proof_1_2	theorem	Quot.sound,propext		primary
+Answer	Liu.bestOnRows	theorem	Classical.choice,Quot.sound,propext	public	primary
+Answer	Liu.sharpRow	theorem	Classical.choice,Quot.sound,propext	public	primary
+Answer	Liu.sharpRow._proof_1_1	theorem	Quot.sound,propext		primary
+Answer	Liu.sharpRow._proof_1_2	theorem	Quot.sound,propext		primary
+Answer	Liu.sharpRow._proof_1_3	theorem	Quot.sound,propext		primary
+Answer	Liu.sharpRow._proof_1_4	theorem	Quot.sound,propext		primary
+Answer	Liu.sharpRow._proof_1_5	theorem	Quot.sound,propext		primary
+Answer	Liu.sharpRow._proof_1_6	theorem	Quot.sound,propext		primary
+Answer	Liu.sharpRow._proof_1_7	theorem	Quot.sound,propext		primary
+Answer	Liu.sharpRow._proof_1_8	theorem	Quot.sound,propext		primary
+Answer	Liu.sharpRow._proof_1_9	theorem	Quot.sound,propext		primary
+Band	Liu.Band	inductive			primary
+Band	Liu.Band.ab	theorem			primary
+Band	Liu.Band.bc	theorem			primary
+Band	Liu.Band.big	theorem			primary
+Band	Liu.Band.bl	theorem			primary
+Band	Liu.Band.br	theorem			primary
+Band	Liu.Band.casesOn	definition			primary
+Band	Liu.Band.cl	theorem			primary
+Band	Liu.Band.cr	theorem			primary
+Band	Liu.Band.grid	theorem			primary
+Band	Liu.Band.len	theorem			primary
+Band	Liu.Band.mk	constructor			primary
+Band	Liu.Band.mk._flat_ctor	definition			primary
+Band	Liu.Band.pa	theorem			primary
+Band	Liu.Band.per	theorem			primary
+Band	Liu.Band.rec	recursor			primary
+Band	Liu.Band.recOn	definition			primary
+Band	Liu.Band.s	theorem			primary
+Band	Liu.Band.side	theorem			primary
+Band	Liu.Pack	definition			primary
+Band	Liu.Touch	definition			primary
+Band	Liu.bandLow	theorem	Classical.choice,Quot.sound,propext	public	primary
+Band	Liu.bandLow._proof_1_1	theorem	Quot.sound,propext		primary
+Band	Liu.bandLow._proof_1_2	theorem	Quot.sound,propext		primary
+Band	Liu.bandLow._proof_1_3	theorem	Quot.sound,propext		primary
+Band	Liu.bandLow._proof_1_4	theorem	Quot.sound,propext		primary
+Band	Liu.bandOne	theorem	Classical.choice,Quot.sound,propext	public	primary
+Band	Liu.bandOne._proof_1_1	theorem	Quot.sound,propext		primary
+Band	Liu.bandOne._proof_1_2	theorem	Quot.sound,propext		primary
+Band	Liu.bandOne._proof_1_3	theorem	Quot.sound,propext		primary
+Band	Liu.bandOne._proof_1_4	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue	theorem	Classical.choice,Quot.sound,propext	public	primary
+Band	Liu.bandValue._proof_1_1	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue._proof_1_10	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue._proof_1_11	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue._proof_1_12	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue._proof_1_13	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue._proof_1_2	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue._proof_1_3	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue._proof_1_4	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue._proof_1_5	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue._proof_1_6	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue._proof_1_7	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue._proof_1_8	theorem	Quot.sound,propext		primary
+Band	Liu.bandValue._proof_1_9	theorem	Quot.sound,propext		primary
+Band	Liu.bandWin	theorem	Classical.choice,Quot.sound,propext	public	primary
+Band	Liu.bandWin._proof_1_1	theorem	Quot.sound,propext		primary
+Band	Liu.bandWin._proof_1_10	theorem	Quot.sound,propext		primary
+Band	Liu.bandWin._proof_1_11	theorem	Quot.sound,propext		primary
+Band	Liu.bandWin._proof_1_12	theorem	Quot.sound,propext		primary
+Band	Liu.bandWin._proof_1_2	theorem	Quot.sound,propext		primary
+Band	Liu.bandWin._proof_1_3	theorem	Quot.sound,propext		primary
+Band	Liu.bandWin._proof_1_4	theorem	Quot.sound,propext		primary
+Band	Liu.bandWin._proof_1_5	theorem	Quot.sound,propext		primary
+Band	Liu.bandWin._proof_1_6	theorem	Quot.sound,propext		primary
+Band	Liu.bandWin._proof_1_7	theorem	Quot.sound,propext		primary
+Band	Liu.bandWin._proof_1_8	theorem	Quot.sound,propext		primary
+Band	Liu.bandWin._proof_1_9	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack	theorem	Classical.choice,Quot.sound,propext	public	primary
+Band	Liu.fromPack._proof_1_1	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_10	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_11	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_12	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_13	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_14	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_15	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_16	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_2	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_3	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_4	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_5	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_6	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_7	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_8	theorem	Quot.sound,propext		primary
+Band	Liu.fromPack._proof_1_9	theorem	Quot.sound,propext		primary
+Band	Liu.leftRoom	theorem	Quot.sound,propext	public	primary
+Band	Liu.touchAny	theorem	Classical.choice,Quot.sound,propext	public	primary
+Band	Liu.touchIff	theorem	Classical.choice,Quot.sound,propext	public	primary
+Band	Liu.touchIff._proof_1_1	theorem	Quot.sound,propext		primary
+Band	Liu.touchIff._proof_1_2	theorem	Quot.sound,propext		primary
+Band	Liu.touchIff._proof_1_3	theorem	Quot.sound,propext		primary
+Band	Liu.touchIff._proof_1_4	theorem	Quot.sound,propext		primary
+Band	Liu.touchIff._proof_1_5	theorem	Quot.sound,propext		primary
+Band	Liu.touchIff._proof_1_6	theorem	Quot.sound,propext		primary
+Band	Liu.touchIff._proof_1_7	theorem	Quot.sound,propext		primary
+Band	Liu.touchIff._proof_1_8	theorem	Quot.sound,propext		primary
+Band	Liu.touchIff._proof_1_9	theorem	Quot.sound,propext		primary
+Base	Liu.Grid	definition			primary
+Base	Liu.Grid.gap	theorem	Quot.sound,propext	public	primary
+Base	Liu.Grid.gap._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.Grid.gap._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.Grid.minus	theorem	propext	public	primary
+Base	Liu.Grid.order	theorem	Quot.sound,propext	public	primary
+Base	Liu.Grid.order._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.Grid.order._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.Grid.plus	theorem	propext	public	primary
+Base	Liu.Low	definition			primary
+Base	Liu.Setup	inductive			primary
+Base	Liu.Setup.ab	theorem			primary
+Base	Liu.Setup.bc	theorem			primary
+Base	Liu.Setup.casesOn	definition			primary
+Base	Liu.Setup.mk	constructor			primary
+Base	Liu.Setup.mk._flat_ctor	definition			primary
+Base	Liu.Setup.pa	theorem			primary
+Base	Liu.Setup.rec	recursor			primary
+Base	Liu.Setup.recOn	definition			primary
+Base	Liu.Setup.s	theorem			primary
+Base	Liu.Setup.u	theorem			primary
+Base	Liu.afterB	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.afterB._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.afterB._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.afterC	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.afterC._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.afterC._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.alt	theorem	Quot.sound,propext	public	primary
+Base	Liu.alt._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.alt._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.atP	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.atP._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.atP._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.atP._proof_1_3	theorem	Quot.sound,propext		primary
+Base	Liu.atP._proof_1_4	theorem	Quot.sound,propext		primary
+Base	Liu.atP._proof_1_5	theorem	Quot.sound,propext		primary
+Base	Liu.beginN	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.beginN._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.beginN._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.beginZ	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.cycleZ	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.cycleZ._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.cycleZ._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.cycleZ._proof_1_3	theorem	Quot.sound,propext		primary
+Base	Liu.early	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.early._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.early._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.early._proof_1_3	theorem	Quot.sound,propext		primary
+Base	Liu.early._proof_1_4	theorem	Quot.sound,propext		primary
+Base	Liu.early._proof_1_5	theorem	Quot.sound,propext		primary
+Base	Liu.early._proof_1_6	theorem	Quot.sound,propext		primary
+Base	Liu.early._proof_1_7	theorem	Quot.sound,propext		primary
+Base	Liu.early._proof_1_8	theorem	Quot.sound,propext		primary
+Base	Liu.forceEven	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.forceEven._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.forceEven._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.forceEven._proof_1_3	theorem	Quot.sound,propext		primary
+Base	Liu.forceEven._proof_1_4	theorem	Quot.sound,propext		primary
+Base	Liu.forceEven._proof_1_5	theorem	Quot.sound,propext		primary
+Base	Liu.forceEven._proof_1_6	theorem	Quot.sound,propext		primary
+Base	Liu.forceEven._proof_1_7	theorem	Quot.sound,propext		primary
+Base	Liu.forceEven._proof_1_8	theorem	Quot.sound,propext		primary
+Base	Liu.forceEven._proof_1_9	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.forceOdd._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_10	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_11	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_12	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_13	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_14	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_15	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_16	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_17	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_18	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_19	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_3	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_4	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_5	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_6	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_7	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_8	theorem	Quot.sound,propext		primary
+Base	Liu.forceOdd._proof_1_9	theorem	Quot.sound,propext		primary
+Base	Liu.grid0	theorem	propext	public	primary
+Base	Liu.grid2	theorem	propext	public	primary
+Base	Liu.hit	theorem	Quot.sound,propext	public	primary
+Base	Liu.hit._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.low_iff	theorem	Quot.sound,propext	public	primary
+Base	Liu.low_iff._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.low_iff._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.noShort	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.noShort._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.noShort._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.oddMiss	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.oddMiss._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.oddMiss._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.oddStep	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.oddStep._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.oddStep._proof_1_10	theorem	Quot.sound,propext		primary
+Base	Liu.oddStep._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.oddStep._proof_1_3	theorem	Quot.sound,propext		primary
+Base	Liu.oddStep._proof_1_4	theorem	Quot.sound,propext		primary
+Base	Liu.oddStep._proof_1_5	theorem	Quot.sound,propext		primary
+Base	Liu.oddStep._proof_1_6	theorem	Quot.sound,propext		primary
+Base	Liu.oddStep._proof_1_7	theorem	Quot.sound,propext		primary
+Base	Liu.oddStep._proof_1_8	theorem	Quot.sound,propext		primary
+Base	Liu.oddStep._proof_1_9	theorem	Quot.sound,propext		primary
+Base	Liu.splitGrid	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.splitGrid._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.splitGrid._proof_1_2	theorem	Classical.choice,Quot.sound,propext		primary
+Base	Liu.toggle	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.toggle._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.toggle._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.toggle._proof_1_3	theorem	Quot.sound,propext		primary
+Base	Liu.toggle._proof_1_4	theorem	Quot.sound,propext		primary
+Base	Liu.toggle._proof_1_5	theorem	Quot.sound,propext		primary
+Base	Liu.wrap	theorem	Classical.choice,Quot.sound,propext	public	primary
+Base	Liu.wrap._proof_1_1	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_10	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_11	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_12	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_13	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_14	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_15	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_16	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_17	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_18	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_19	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_2	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_3	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_4	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_5	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_6	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_7	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_8	theorem	Quot.sound,propext		primary
+Base	Liu.wrap._proof_1_9	theorem	Quot.sound,propext		primary
+Compress	Liu.Five	definition			primary
+Compress	Liu.Five.eq_1	theorem			primary
+Compress	Liu.complement	theorem	Classical.choice,Quot.sound,propext	public	primary
+Compress	Liu.complement._proof_1_1	theorem	Quot.sound,propext		primary
+Compress	Liu.complement._proof_1_10	theorem	Quot.sound,propext		primary
+Compress	Liu.complement._proof_1_11	theorem	Quot.sound,propext		primary
+Compress	Liu.complement._proof_1_2	theorem	Quot.sound,propext		primary
+Compress	Liu.complement._proof_1_3	theorem	Quot.sound,propext		primary
+Compress	Liu.complement._proof_1_4	theorem	Quot.sound,propext		primary
+Compress	Liu.complement._proof_1_5	theorem	Quot.sound,propext		primary
+Compress	Liu.complement._proof_1_6	theorem	Quot.sound,propext		primary
+Compress	Liu.complement._proof_1_7	theorem	Quot.sound,propext		primary
+Compress	Liu.complement._proof_1_8	theorem	Quot.sound,propext		primary
+Compress	Liu.complement._proof_1_9	theorem	Quot.sound,propext		primary
+Compress	Liu.fiveBand	theorem	Classical.choice,Quot.sound,propext	public	primary
+Compress	Liu.fiveBand._proof_1_1	theorem	Quot.sound,propext		primary
+Compress	Liu.fiveBand._proof_1_10	theorem	Classical.choice,Quot.sound,propext		primary
+Compress	Liu.fiveBand._proof_1_11	theorem	Classical.choice,Quot.sound,propext		primary
+Compress	Liu.fiveBand._proof_1_12	theorem	Classical.choice,Quot.sound,propext		primary
+Compress	Liu.fiveBand._proof_1_13	theorem	Quot.sound,propext		primary
+Compress	Liu.fiveBand._proof_1_2	theorem	Quot.sound,propext		primary
+Compress	Liu.fiveBand._proof_1_3	theorem	Quot.sound,propext		primary
+Compress	Liu.fiveBand._proof_1_4	theorem	Classical.choice,Quot.sound,propext		primary
+Compress	Liu.fiveBand._proof_1_5	theorem	Classical.choice,Quot.sound,propext		primary
+Compress	Liu.fiveBand._proof_1_6	theorem	Classical.choice,Quot.sound,propext		primary
+Compress	Liu.fiveBand._proof_1_7	theorem	Classical.choice,Quot.sound,propext		primary
+Compress	Liu.fiveBand._proof_1_8	theorem	Classical.choice,Quot.sound,propext		primary
+Compress	Liu.fiveBand._proof_1_9	theorem	Classical.choice,Quot.sound,propext		primary
+Compress	Liu.fiveSize	theorem	Quot.sound,propext	public	primary
+Compress	Liu.greatestNat	theorem	Classical.choice,Quot.sound,propext	public	primary
+Compress	Liu.greatestNat._proof_1_1	theorem	Quot.sound,propext		primary
+Compress	Liu.highDom	theorem	Classical.choice,Quot.sound,propext	public	primary
+Compress	Liu.highDom._proof_1_1	theorem	Quot.sound,propext		primary
+Compress	Liu.highDom._proof_1_2	theorem	Quot.sound,propext		primary
+Compress	Liu.highDom._proof_1_3	theorem	Quot.sound,propext		primary
+Compress	Liu.highDom._proof_1_4	theorem	Quot.sound,propext		primary
+Compress	Liu.highDom._proof_1_5	theorem	Quot.sound,propext		primary
+Compress	Liu.highDom._proof_1_6	theorem	Quot.sound,propext		primary
+Compress	Liu.leastNat	theorem	Classical.choice,Quot.sound,propext	public	primary
+Compress	Liu.lowDom	theorem	Classical.choice,Quot.sound,propext	public	primary
+Compress	Liu.lowDom._proof_1_1	theorem	Quot.sound,propext		primary
+Compress	Liu.lowDom._proof_1_2	theorem	Quot.sound,propext		primary
+Compress	Liu.lowDom._proof_1_3	theorem	Quot.sound,propext		primary
+Compress	Liu.lowDom._proof_1_4	theorem	Quot.sound,propext		primary
+Compress	Liu.lowDom._proof_1_5	theorem	Quot.sound,propext		primary
+Compress	Liu.makePack	theorem	Quot.sound,propext	public	primary
+Compress	Liu.residue	theorem	Classical.choice,Quot.sound,propext	public	primary
+Compress	Liu.residue._proof_1_1	theorem	Quot.sound,propext		primary
+Compress	Liu.residue._proof_1_2	theorem	Quot.sound,propext		primary
+Compress	Liu.residue._proof_1_3	theorem	Quot.sound,propext		primary
+Compress	Liu.residue._proof_1_4	theorem	Quot.sound,propext		primary
+Compress	Liu.residue._proof_1_5	theorem	Quot.sound,propext		primary
+Compress	Liu.residue._proof_1_6	theorem	Quot.sound,propext		primary
+Compress	Liu.thin	theorem	Classical.choice,Quot.sound,propext	public	primary
+Compress	Liu.thin._proof_1_2	theorem	Quot.sound,propext		primary
+Compress	Liu.thin._proof_1_3	theorem	Quot.sound,propext		primary
+Compress	Liu.thin._proof_1_4	theorem	Quot.sound,propext		primary
+Compress	Liu.thin._proof_1_5	theorem	Quot.sound,propext		primary
+Compress	Liu.thin._proof_1_6	theorem	Quot.sound,propext		primary
+Compress	Liu.wide	theorem	Classical.choice,Quot.sound,propext	public	primary
+Compress	Liu.wide._proof_1_1	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_10	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_12	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_13	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_14	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_15	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_16	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_17	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_18	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_19	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_2	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_20	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_21	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_22	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_23	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_24	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_3	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_4	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_5	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_6	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_7	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_8	theorem	Quot.sound,propext		primary
+Compress	Liu.wide._proof_1_9	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven	theorem	Classical.choice,Quot.sound,propext	public	primary
+Edges	Liu.additiveEven._proof_1_1	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_10	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_11	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_12	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_13	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_14	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_15	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_16	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_17	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_18	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_2	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_3	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_4	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_5	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_6	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_7	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_8	theorem	Quot.sound,propext		primary
+Edges	Liu.additiveEven._proof_1_9	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last	theorem	Classical.choice,Quot.sound,propext	public	primary
+Edges	Liu.gap_last._proof_1_1	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_10	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_11	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_12	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_13	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_14	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_15	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_16	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_2	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_3	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_4	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_5	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_6	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_7	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_8	theorem	Quot.sound,propext		primary
+Edges	Liu.gap_last._proof_1_9	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB	theorem	Classical.choice,Quot.sound,propext	public	primary
+Edges	Liu.harmB._proof_1_1	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_10	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_11	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_12	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_13	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_14	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_15	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_16	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_17	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_18	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_19	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_2	theorem	Classical.choice,Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_20	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_21	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_22	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_23	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_24	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_25	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_26	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_27	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_28	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_29	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_3	theorem	Classical.choice,Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_30	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_31	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_32	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_4	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_5	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_6	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_7	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_8	theorem	Quot.sound,propext		primary
+Edges	Liu.harmB._proof_1_9	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC	theorem	Classical.choice,Quot.sound,propext	public	primary
+Edges	Liu.harmC._proof_1_1	theorem	Classical.choice,Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_10	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_11	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_12	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_13	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_14	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_15	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_16	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_17	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_18	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_19	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_2	theorem	Classical.choice,Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_20	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_21	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_22	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_23	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_24	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_3	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_4	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_5	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_6	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_7	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_8	theorem	Quot.sound,propext		primary
+Edges	Liu.harmC._proof_1_9	theorem	Quot.sound,propext		primary
+Edges	Liu.harmonicEarly	theorem	Classical.choice,Quot.sound,propext	public	primary
+Edges	Liu.harmonicEarly._proof_1_1	theorem	Quot.sound,propext		primary
+Edges	Liu.harmonicEarly._proof_1_10	theorem	Quot.sound,propext		primary
+Edges	Liu.harmonicEarly._proof_1_11	theorem	Quot.sound,propext		primary
+Edges	Liu.harmonicEarly._proof_1_2	theorem	Quot.sound,propext		primary
+Edges	Liu.harmonicEarly._proof_1_3	theorem	Quot.sound,propext		primary
+Edges	Liu.harmonicEarly._proof_1_4	theorem	Quot.sound,propext		primary
+Edges	Liu.harmonicEarly._proof_1_5	theorem	Quot.sound,propext		primary
+Edges	Liu.harmonicEarly._proof_1_6	theorem	Quot.sound,propext		primary
+Edges	Liu.harmonicEarly._proof_1_7	theorem	Quot.sound,propext		primary
+Edges	Liu.harmonicEarly._proof_1_8	theorem	Quot.sound,propext		primary
+Edges	Liu.harmonicEarly._proof_1_9	theorem	Quot.sound,propext		primary
+Edges	Liu.runOdd	theorem	Classical.choice,Quot.sound,propext	public	primary
+Edges	Liu.runOdd._proof_1_1	theorem	Quot.sound,propext		primary
+Edges	Liu.runOdd._proof_1_2	theorem	Quot.sound,propext		primary
+Edges	Liu.runOdd._proof_1_3	theorem	Quot.sound,propext		primary
+Edges	Liu.runOdd._proof_1_4	theorem	Quot.sound,propext		primary
+Edges	Liu.runOdd._proof_1_5	theorem	Quot.sound,propext		primary
+Edges	Liu.runOdd._proof_1_6	theorem	Quot.sound,propext		primary
+Edges	Liu.runOdd._proof_1_7	theorem	Quot.sound,propext		primary
+Edges	Liu.runOdd._proof_1_8	theorem	Quot.sound,propext		primary
+Edges	Liu.runOdd._proof_1_9	theorem	Quot.sound,propext		primary
+Game	Liu.AtMost	definition			primary
+Game	Liu.Minimal	definition			primary
+Game	Liu.Period	definition			primary
+Game	Liu.Pure	definition			primary
+Game	Liu.Rule	definition			primary
+Game	Liu.SG	inductive			primary
+Game	Liu.SG.avoid	theorem			primary
+Game	Liu.SG.block	theorem		public	primary
+Game	Liu.SG.casesOn	definition			primary
+Game	Liu.SG.cover	theorem			primary
+Game	Liu.SG.down	theorem		public	primary
+Game	Liu.SG.lost	theorem	Classical.choice,Quot.sound,propext	public	primary
+Game	Liu.SG.mk	constructor			primary
+Game	Liu.SG.mk._flat_ctor	definition			primary
+Game	Liu.SG.pos	theorem			primary
+Game	Liu.SG.rebuild	theorem	Quot.sound,propext	public	primary
+Game	Liu.SG.rebuild._proof_1_1	theorem	Quot.sound,propext		primary
+Game	Liu.SG.rebuild._proof_1_2	theorem	Quot.sound,propext		primary
+Game	Liu.SG.rebuild._proof_1_3	theorem	Quot.sound,propext		primary
+Game	Liu.SG.rebuild._proof_1_4	theorem	Quot.sound,propext		primary
+Game	Liu.SG.rebuild._proof_1_5	theorem	Quot.sound,propext		primary
+Game	Liu.SG.rec	recursor			primary
+Game	Liu.SG.recOn	definition			primary
+Game	Liu.SG.win	theorem	Quot.sound,propext	public	primary
+Game	Liu.SG.win._proof_1_1	theorem	Quot.sound,propext		primary
+Game	Liu.Shortest3	definition			primary
+Game	Liu.Sub	definition			primary
+Game	Liu.Tab	definition			primary
+Game	Liu.Tab.eq_1	theorem			primary
+Game	Liu.Tri	definition			primary
+Game	Liu.Tri.eq_1	theorem			primary
+Game	Liu.Word	definition			primary
+Game	Liu.Z	definition			primary
+Game	Liu.cutoff	theorem	Quot.sound,propext	public	primary
+Game	Liu.first	theorem	Classical.choice,Quot.sound,propext	public	primary
+Game	Liu.first._proof_1_1	theorem	Quot.sound,propext		primary
+Game	Liu.first._proof_1_2	theorem	Quot.sound,propext		primary
+Game	Liu.first._proof_1_3	theorem	Quot.sound,propext		primary
+Game	Liu.forced	theorem	propext	public	primary
+Game	Liu.fromSub	theorem		public	primary
+Game	Liu.minStep	theorem	Classical.choice,Quot.sound,propext	public	primary
+Game	Liu.minStep._proof_1_1	theorem	Quot.sound,propext		primary
+Game	Liu.minStep._proof_1_2	theorem	Quot.sound,propext		primary
+Game	Liu.minStep._proof_1_3	theorem	Quot.sound,propext		primary
+Game	Liu.minStep._proof_1_4	theorem	Quot.sound,propext		primary
+Game	Liu.shift	theorem		public	primary
+Game	Liu.truncate	theorem	Quot.sound,propext	public	primary
+Game	Liu.truncate._proof_1_1	theorem	Quot.sound,propext		primary
+Game	Liu.unique	theorem	Quot.sound,propext	public	primary
+Game	Liu.unique._proof_1_1	theorem	Quot.sound,propext		primary
+Main	Liu.Cases	definition			primary
+Main	Liu.Classification	definition			primary
+Main	Liu.periodLarge	theorem	Quot.sound,propext	public	primary
+Main	Liu.periodLarge._proof_1_3	theorem	Quot.sound,propext		primary
+Main	Liu.periodLarge._simp_1_1	theorem	propext		primary
+Main	Liu.periodLarge._simp_1_2	theorem	propext		primary
+Main	Liu.reduceCases	theorem	Classical.choice,Quot.sound,propext	public	primary
+Main	Liu.reduceCases._proof_1_1	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_10	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_11	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_12	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_13	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_14	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_15	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_16	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_17	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_18	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_2	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_3	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_4	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_5	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_6	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_7	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_8	theorem	Quot.sound,propext		primary
+Main	Liu.reduceCases._proof_1_9	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose	theorem	Classical.choice,Quot.sound,propext	public	primary
+Main	Liu.tooClose._proof_1_1	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_10	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_11	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_12	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_13	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_14	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_15	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_16	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_2	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_3	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_4	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_5	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_6	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_7	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_8	theorem	Quot.sound,propext		primary
+Main	Liu.tooClose._proof_1_9	theorem	Quot.sound,propext		primary
+Main	Liu.upper	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.earlyZ	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.evenA	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.evenA._proof_1_1	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_10	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_11	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_12	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_13	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_14	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_15	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_16	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_17	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_18	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_2	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_3	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_4	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_5	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_6	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_7	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_8	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenA._proof_1_9	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.evenCentral._proof_1_1	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_10	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_11	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_12	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_13	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_14	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_15	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_16	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_2	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_3	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_4	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_5	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_6	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_7	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_8	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenCentral._proof_1_9	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.evenTail._proof_1_1	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_10	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_11	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_12	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_13	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_14	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_15	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_2	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_3	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_4	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_5	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_6	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_7	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_8	theorem	Quot.sound,propext		primary
+Rigid	Liu.evenTail._proof_1_9	theorem	Quot.sound,propext		primary
+Rigid	Liu.forceC	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.forceC._proof_1_1	theorem	Quot.sound,propext		primary
+Rigid	Liu.forceC._proof_1_2	theorem	Quot.sound,propext		primary
+Rigid	Liu.forceC._proof_1_3	theorem	Quot.sound,propext		primary
+Rigid	Liu.forceC._proof_1_4	theorem	Quot.sound,propext		primary
+Rigid	Liu.forceC._proof_1_5	theorem	Quot.sound,propext		primary
+Rigid	Liu.forceC._proof_1_6	theorem	Quot.sound,propext		primary
+Rigid	Liu.mirror	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.mirror._proof_1_1	theorem	Quot.sound,propext		primary
+Rigid	Liu.mirror._proof_1_2	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.oddA._proof_1_1	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_10	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_11	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_12	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_13	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_14	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_15	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_16	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_2	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_3	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_4	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_5	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_6	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_7	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_8	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddA._proof_1_9	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddCentral	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.oddCentral._proof_1_1	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddCentral._proof_1_10	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddCentral._proof_1_2	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddCentral._proof_1_3	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddCentral._proof_1_4	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddCentral._proof_1_5	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddCentral._proof_1_6	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddCentral._proof_1_7	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddCentral._proof_1_8	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddCentral._proof_1_9	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.oddTail._proof_1_1	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_10	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_11	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_12	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_13	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_14	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_15	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_16	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_2	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_3	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_4	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_5	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_6	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_7	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_8	theorem	Quot.sound,propext		primary
+Rigid	Liu.oddTail._proof_1_9	theorem	Quot.sound,propext		primary
+Rigid	Liu.shortTail	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.shortTail._proof_1_1	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallA	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.smallA._proof_1_1	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallA._proof_1_2	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallA._proof_1_3	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallA._proof_1_4	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallA._proof_1_5	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallA._proof_1_6	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallA._proof_1_7	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallB	theorem	Classical.choice,Quot.sound,propext	public	primary
+Rigid	Liu.smallB._proof_1_1	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallB._proof_1_2	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallB._proof_1_3	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallB._proof_1_4	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallB._proof_1_5	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallB._proof_1_6	theorem	Quot.sound,propext		primary
+Rigid	Liu.smallB._proof_1_7	theorem	Quot.sound,propext		primary
+Sharp	Liu.cardFive	theorem	Classical.choice,Quot.sound,propext	public	primary
+Sharp	Liu.cardFive._proof_1_2	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.cell	definition			primary
+Sharp	Liu.commonCover	theorem	Classical.choice,Quot.sound,propext	public	primary
+Sharp	Liu.commonCover._proof_1_1	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_10	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_11	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_12	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_13	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_14	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_2	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_3	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_4	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_5	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_6	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_7	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_8	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.commonCover._proof_1_9	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.cyclic	definition			primary
+Sharp	Liu.cyclic.eq_1	theorem			primary
+Sharp	Liu.cyclicPeriod	theorem	propext	public	primary
+Sharp	Liu.cyclicSG	theorem	Quot.sound,propext	public	primary
+Sharp	Liu.cyclicSG._proof_1_1	theorem	Quot.sound,propext		primary
+Sharp	Liu.cyclicSG._proof_1_2	theorem	Quot.sound,propext		primary
+Sharp	Liu.cyclicSG._proof_1_3	theorem	Quot.sound,propext		primary
+Sharp	Liu.cyclicSG._proof_1_4	theorem	Quot.sound,propext		primary
+Sharp	Liu.cyclicSG._proof_1_5	theorem	Quot.sound,propext		primary
+Sharp	Liu.cyclicSG._proof_1_6	theorem	Quot.sound,propext		primary
+Sharp	Liu.cyclicSG._proof_1_7	theorem	Quot.sound,propext		primary
+Sharp	Liu.cyclicSG._proof_1_8	theorem	Quot.sound,propext		primary
+Sharp	Liu.cyclicSG._proof_1_9	theorem	Quot.sound,propext		primary
+Sharp	Liu.exactPeriod	theorem	Quot.sound,propext	public	primary
+Sharp	Liu.exactPeriod._proof_1_1	theorem	Quot.sound,propext		primary
+Sharp	Liu.exactPeriod._proof_1_10	theorem	Quot.sound,propext		primary
+Sharp	Liu.exactPeriod._proof_1_2	theorem	Quot.sound,propext		primary
+Sharp	Liu.exactPeriod._proof_1_3	theorem	Quot.sound,propext		primary
+Sharp	Liu.exactPeriod._proof_1_4	theorem	Quot.sound,propext		primary
+Sharp	Liu.exactPeriod._proof_1_5	theorem	Quot.sound,propext		primary
+Sharp	Liu.exactPeriod._proof_1_6	theorem	Quot.sound,propext		primary
+Sharp	Liu.exactPeriod._proof_1_7	theorem	Quot.sound,propext		primary
+Sharp	Liu.exactPeriod._proof_1_8	theorem	Quot.sound,propext		primary
+Sharp	Liu.exactPeriod._proof_1_9	theorem	Quot.sound,propext		primary
+Sharp	Liu.height3	theorem	Classical.choice,Quot.sound,propext	public	primary
+Sharp	Liu.height3._proof_1_1	theorem	Quot.sound,propext		primary
+Sharp	Liu.height3._proof_1_2	theorem	Quot.sound,propext		primary
+Sharp	Liu.height3._proof_1_3	theorem	Quot.sound,propext		primary
+Sharp	Liu.height3._proof_1_4	theorem	Quot.sound,propext		primary
+Sharp	Liu.height3._proof_1_5	theorem	Quot.sound,propext		primary
+Sharp	Liu.height3._proof_1_6	theorem	Quot.sound,propext		primary
+Sharp	Liu.indispensable	theorem	Quot.sound,propext	public	primary
+Sharp	Liu.indispensable._proof_1_1	theorem	Quot.sound,propext		primary
+Sharp	Liu.indispensable._proof_1_2	theorem	Quot.sound,propext		primary
+Sharp	Liu.indispensable._proof_1_3	theorem	Quot.sound,propext		primary
+Sharp	Liu.indispensable._proof_1_4	theorem	Quot.sound,propext		primary
+Sharp	Liu.indispensable._proof_1_5	theorem	Quot.sound,propext		primary
+Sharp	Liu.indispensable._proof_1_6	theorem	Quot.sound,propext		primary
+Sharp	Liu.listLower	theorem	Classical.choice,Quot.sound,propext	public	primary
+Sharp	Liu.longRule	definition			primary
+Sharp	Liu.longRule.eq_1	theorem			primary
+Sharp	Liu.minFive	theorem	Classical.choice,Quot.sound,propext	public	primary
+Sharp	Liu.minFive._proof_1_1	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.minFive._proof_1_2	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.minFive._proof_1_3	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.minFive._proof_1_4	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.minFive._proof_1_5	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.minThree	theorem	Classical.choice,Quot.sound,propext	public	primary
+Sharp	Liu.minThree._proof_1_1	theorem	Quot.sound,propext		primary
+Sharp	Liu.minThree._proof_1_2	theorem	Quot.sound,propext		primary
+Sharp	Liu.minThree._proof_1_3	theorem	Quot.sound,propext		primary
+Sharp	Liu.minThree._proof_1_4	theorem	Quot.sound,propext		primary
+Sharp	Liu.minThree._proof_1_5	theorem	Quot.sound,propext		primary
+Sharp	Liu.minThree._proof_1_6	theorem	Quot.sound,propext		primary
+Sharp	Liu.noEqual	theorem	Quot.sound,propext	public	primary
+Sharp	Liu.noEqual._proof_1_1	theorem	Quot.sound,propext		primary
+Sharp	Liu.noEqual._proof_1_2	theorem	Quot.sound,propext		primary
+Sharp	Liu.noEqual._proof_1_3	theorem	Quot.sound,propext		primary
+Sharp	Liu.noEqual._proof_1_4	theorem	Quot.sound,propext		primary
+Sharp	Liu.realizes	theorem	Classical.choice,Quot.sound,propext	public	primary
+Sharp	Liu.realizes._proof_1_1	theorem	Quot.sound,propext		primary
+Sharp	Liu.realizes._proof_1_2	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.realizes._proof_1_3	theorem	Classical.choice,Quot.sound,propext		primary
+Sharp	Liu.seq	definition			primary
+Sharp	Liu.seqStart	theorem	propext	public	primary
+Sharp	Liu.sharp	theorem	Classical.choice,Quot.sound,propext	public	primary
+Sharp	Liu.sharp._proof_1_1	theorem	Quot.sound,propext		primary
+Sharp	Liu.shortRule	definition			primary
+Tables	Liu.PublishedPeriods	definition			primary
+Tables	Liu.Rows	definition			primary
+Tables	Liu.casesOfRows	theorem	Quot.sound,propext	public	primary
+Tables	Liu.casesOfRows._proof_1_1	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_10	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_11	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_12	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_13	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_14	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_15	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_16	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_17	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_18	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_19	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_2	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_20	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_21	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_22	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_23	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_24	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_3	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_4	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_5	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_6	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_7	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_8	theorem	Quot.sound,propext		primary
+Tables	Liu.casesOfRows._proof_1_9	theorem	Quot.sound,propext		primary
+Tables	Liu.decompose	theorem	Quot.sound,propext	public	primary
+Tables	Liu.decompose._proof_1_1	theorem	Quot.sound,propext		primary
+Tables	Liu.decompose._proof_1_2	theorem	Quot.sound,propext		primary
+Tables	Liu.fromA	theorem	Quot.sound,propext	public	primary
+Tables	Liu.fromA._proof_1_1	theorem	Quot.sound,propext		primary
+Tables	Liu.fromA._proof_1_2	theorem	Quot.sound,propext		primary
+Tables	Liu.fromA._proof_1_3	theorem	Quot.sound,propext		primary
+Tables	Liu.fromA._proof_1_4	theorem	Quot.sound,propext		primary
+Tables	Liu.fromB	theorem	Quot.sound,propext	public	primary
+Tables	Liu.fromB._proof_1_1	theorem	Quot.sound,propext		primary
+Tables	Liu.fromB._proof_1_2	theorem	Quot.sound,propext		primary
+Tables	Liu.fromB._proof_1_3	theorem	Quot.sound,propext		primary
+Tables	Liu.fromB._proof_1_4	theorem	Quot.sound,propext		primary
+Tables	Liu.fromB._proof_1_5	theorem	Quot.sound,propext		primary
+Tables	Liu.fromB._proof_1_6	theorem	Quot.sound,propext		primary
+Tables	Liu.gridScale	theorem	propext	public	primary
+Tables	Liu.ofPublished	theorem	Quot.sound,propext	public	primary
+Tables	Liu.scaleRows	theorem	propext	public	primary

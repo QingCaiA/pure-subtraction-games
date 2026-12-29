@@ -1,3 +1,15 @@
+## [A sharp five-move bound for inclusion-minimal representations of purely periodic subtraction games with shortest size three](MinimalTables/README.md)
+
+纯周期减法博弈中最短表示恰有三步时，包含极小表示至多五步
+
+In normal-play one-heap subtraction, suppose the full Sprague-Grundy sequence is periodic from heap zero and its shortest move set has size three. Every inclusion-minimal move set giving the same value at every heap has at most five elements, even allowing infinite competitors. The bound is attained for infinitely many distinct least periods. The Lean proof of the general bound assumes the period classification of Manabe (arXiv:2609.05358v3) as an explicit hypothesis. The sharp examples are formalized independently. This addresses Liu’s question (arXiv:2612.40476, p. 4).
+
+OpenAI Codex generated mathematical arguments, Lean code and documentation. Gemini Helium assisted with literature searches and static review of drafts. This software release includes a technical report. It has not undergone human peer review and makes no claim of priority.
+
+[Report and source](MinimalTables/README.md) · [Previous snapshot](https://github.com/QingCaiA/pure-subtraction-games/tree/ee22996d4d2c5efa6ed26b24b8861ca049959b54)
+
+---
+
 # Pure outcome periods in subtraction games
 
 **Literature update · 24 December 2026.** [Low, Theorem 1.1](https://arxiv.org/abs/2612.36820v1), subsequently proved equality of eventual outcome and Grundy periods for ordinary games with at most three moves, even with a transient. The boundary 13 here concerns the least win/loss period starting at heap zero that can hide a longer Grundy period. The number of moves is a separate parameter.

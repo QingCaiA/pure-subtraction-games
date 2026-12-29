@@ -1,0 +1,1856 @@
+$ lean -j1 -DwarningAsError=true --run Replay.lean Answer Game Base Rigid Edges Angles Band Compress Main Sharp Tables Answer
+MODULE	Game	50
+MODULE	Base	136
+MODULE	Rigid	126
+MODULE	Edges	116
+MODULE	Angles	74
+MODULE	Band	87
+MODULE	Compress	83
+MODULE	Main	43
+MODULE	Sharp	86
+MODULE	Tables	45
+MODULE	Answer	18
+DELTA	864
+GRAPH nodes=2735 axioms=#[propext, Classical.choice, Quot.sound]
+AX	Game	Liu.SG.rebuild	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.SG.rebuild
+AX	Game	Liu.Word	definition	#[]
+REPLAY	Game	Liu.Word
+AX	Game	Liu.SG.avoid	theorem	#[]
+REPLAY	Game	Liu.SG.avoid
+AX	Game	Liu.minStep	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Game	Liu.minStep
+AX	Game	Liu.SG.mk	constructor	#[]
+REPLAY	Game	Liu.SG.mk
+AX	Game	Liu.SG.cover	theorem	#[]
+REPLAY	Game	Liu.SG.cover
+AX	Game	Liu.minStep._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.minStep._proof_1_1
+AX	Game	Liu.SG.block	theorem	#[]
+REPLAY	Game	Liu.SG.block
+AX	Game	Liu.SG.rebuild._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.SG.rebuild._proof_1_4
+AX	Game	Liu.AtMost	definition	#[]
+REPLAY	Game	Liu.AtMost
+AX	Game	Liu.unique._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.unique._proof_1_1
+AX	Game	Liu.unique	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.unique
+AX	Game	Liu.Tri.eq_1	theorem	#[]
+REPLAY	Game	Liu.Tri.eq_1
+AX	Game	Liu.Sub	definition	#[]
+REPLAY	Game	Liu.Sub
+AX	Game	Liu.SG.lost	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Game	Liu.SG.lost
+AX	Game	Liu.Rule	definition	#[]
+REPLAY	Game	Liu.Rule
+AX	Game	Liu.first._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.first._proof_1_2
+AX	Game	Liu.first._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.first._proof_1_3
+AX	Game	Liu.first._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.first._proof_1_1
+AX	Game	Liu.SG.win	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.SG.win
+AX	Game	Liu.SG.recOn	definition	#[]
+REPLAY	Game	Liu.SG.recOn
+AX	Game	Liu.SG	inductive	#[]
+REPLAY	Game	Liu.SG
+AX	Game	Liu.Z	definition	#[]
+REPLAY	Game	Liu.Z
+AX	Game	Liu.SG.mk._flat_ctor	definition	#[]
+REPLAY	Game	Liu.SG.mk._flat_ctor
+AX	Game	Liu.fromSub	theorem	#[]
+REPLAY	Game	Liu.fromSub
+AX	Game	Liu.Tri	definition	#[]
+REPLAY	Game	Liu.Tri
+AX	Game	Liu.SG.pos	theorem	#[]
+REPLAY	Game	Liu.SG.pos
+AX	Game	Liu.minStep._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.minStep._proof_1_2
+AX	Game	Liu.minStep._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.minStep._proof_1_3
+AX	Game	Liu.Period	definition	#[]
+REPLAY	Game	Liu.Period
+AX	Game	Liu.SG.rec	recursor	#[]
+REPLAY	Game	Liu.SG.rec
+AX	Game	Liu.SG.rebuild._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.SG.rebuild._proof_1_5
+AX	Game	Liu.Tab	definition	#[]
+REPLAY	Game	Liu.Tab
+AX	Game	Liu.Pure	definition	#[]
+REPLAY	Game	Liu.Pure
+AX	Game	Liu.truncate._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.truncate._proof_1_1
+AX	Game	Liu.truncate	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.truncate
+AX	Game	Liu.SG.casesOn	definition	#[]
+REPLAY	Game	Liu.SG.casesOn
+AX	Game	Liu.first	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Game	Liu.first
+AX	Game	Liu.Minimal	definition	#[]
+REPLAY	Game	Liu.Minimal
+AX	Game	Liu.shift	theorem	#[]
+REPLAY	Game	Liu.shift
+AX	Game	Liu.SG.rebuild._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.SG.rebuild._proof_1_1
+AX	Game	Liu.cutoff	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.cutoff
+AX	Game	Liu.SG.down	theorem	#[]
+REPLAY	Game	Liu.SG.down
+AX	Game	Liu.minStep._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.minStep._proof_1_4
+AX	Game	Liu.Shortest3	definition	#[]
+REPLAY	Game	Liu.Shortest3
+AX	Game	Liu.forced	theorem	#[propext]
+REPLAY	Game	Liu.forced
+AX	Game	Liu.Tab.eq_1	theorem	#[]
+REPLAY	Game	Liu.Tab.eq_1
+AX	Game	Liu.SG.win._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.SG.win._proof_1_1
+AX	Game	Liu.SG.rebuild._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.SG.rebuild._proof_1_2
+AX	Game	Liu.SG.rebuild._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Game	Liu.SG.rebuild._proof_1_3
+AX	Base	Liu.hit	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.hit
+AX	Base	Liu.wrap._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_1
+AX	Base	Liu.Grid.order._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.Grid.order._proof_1_1
+AX	Base	Liu.low_iff._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.low_iff._proof_1_2
+AX	Base	Liu.toggle._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.toggle._proof_1_4
+AX	Base	Liu.Setup.ab	theorem	#[]
+REPLAY	Base	Liu.Setup.ab
+AX	Base	Liu.atP	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.atP
+AX	Base	Liu.cycleZ._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.cycleZ._proof_1_1
+AX	Base	Liu.grid2	theorem	#[propext]
+REPLAY	Base	Liu.grid2
+AX	Base	Liu.forceEven._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceEven._proof_1_9
+AX	Base	Liu.toggle._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.toggle._proof_1_1
+AX	Base	Liu.forceOdd._proof_1_19	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_19
+AX	Base	Liu.wrap._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_4
+AX	Base	Liu.forceOdd._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_6
+AX	Base	Liu.early._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.early._proof_1_1
+AX	Base	Liu.wrap._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_10
+AX	Base	Liu.wrap._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_16
+AX	Base	Liu.wrap._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_12
+AX	Base	Liu.forceOdd._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_15
+AX	Base	Liu.Setup.bc	theorem	#[]
+REPLAY	Base	Liu.Setup.bc
+AX	Base	Liu.wrap._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_9
+AX	Base	Liu.oddMiss._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.oddMiss._proof_1_2
+AX	Base	Liu.forceEven._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceEven._proof_1_4
+AX	Base	Liu.alt._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.alt._proof_1_2
+AX	Base	Liu.early._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.early._proof_1_6
+AX	Base	Liu.wrap._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_11
+AX	Base	Liu.oddStep._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.oddStep._proof_1_2
+AX	Base	Liu.forceOdd._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_5
+AX	Base	Liu.early._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.early._proof_1_7
+AX	Base	Liu.atP._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.atP._proof_1_1
+AX	Base	Liu.Setup.recOn	definition	#[]
+REPLAY	Base	Liu.Setup.recOn
+AX	Base	Liu.oddStep._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.oddStep._proof_1_3
+AX	Base	Liu.forceOdd._proof_1_18	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_18
+AX	Base	Liu.noShort._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.noShort._proof_1_2
+AX	Base	Liu.oddStep._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.oddStep._proof_1_10
+AX	Base	Liu.forceOdd._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_13
+AX	Base	Liu.toggle._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.toggle._proof_1_5
+AX	Base	Liu.noShort	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.noShort
+AX	Base	Liu.oddStep._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.oddStep._proof_1_9
+AX	Base	Liu.early._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.early._proof_1_5
+AX	Base	Liu.beginZ	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.beginZ
+AX	Base	Liu.Grid.gap	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.Grid.gap
+AX	Base	Liu.Grid.gap._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.Grid.gap._proof_1_1
+AX	Base	Liu.forceOdd._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_17
+AX	Base	Liu.forceOdd._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_7
+AX	Base	Liu.afterC._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.afterC._proof_1_1
+AX	Base	Liu.forceOdd._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_14
+AX	Base	Liu.forceEven._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceEven._proof_1_2
+AX	Base	Liu.forceEven._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceEven._proof_1_3
+AX	Base	Liu.forceOdd._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_1
+AX	Base	Liu.atP._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.atP._proof_1_5
+AX	Base	Liu.afterB._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.afterB._proof_1_2
+AX	Base	Liu.oddStep	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.oddStep
+AX	Base	Liu.forceOdd._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_8
+AX	Base	Liu.forceEven._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceEven._proof_1_8
+AX	Base	Liu.forceOdd._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_10
+AX	Base	Liu.forceOdd._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_16
+AX	Base	Liu.forceOdd._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_12
+AX	Base	Liu.Setup.pa	theorem	#[]
+REPLAY	Base	Liu.Setup.pa
+AX	Base	Liu.afterC	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.afterC
+AX	Base	Liu.Setup.s	theorem	#[]
+REPLAY	Base	Liu.Setup.s
+AX	Base	Liu.afterB._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.afterB._proof_1_1
+AX	Base	Liu.splitGrid	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.splitGrid
+AX	Base	Liu.forceOdd._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_2
+AX	Base	Liu.beginN	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.beginN
+AX	Base	Liu.oddStep._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.oddStep._proof_1_5
+AX	Base	Liu.forceOdd._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_3
+AX	Base	Liu.forceEven._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceEven._proof_1_1
+AX	Base	Liu.early._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.early._proof_1_4
+AX	Base	Liu.forceOdd._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_11
+AX	Base	Liu.forceOdd	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.forceOdd
+AX	Base	Liu.afterC._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.afterC._proof_1_2
+AX	Base	Liu.wrap	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.wrap
+AX	Base	Liu.Grid.order	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.Grid.order
+AX	Base	Liu.Low	definition	#[]
+REPLAY	Base	Liu.Low
+AX	Base	Liu.alt	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.alt
+AX	Base	Liu.Setup	inductive	#[]
+REPLAY	Base	Liu.Setup
+AX	Base	Liu.Setup.mk	constructor	#[]
+REPLAY	Base	Liu.Setup.mk
+AX	Base	Liu.forceEven._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceEven._proof_1_7
+AX	Base	Liu.Grid.gap._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.Grid.gap._proof_1_2
+AX	Base	Liu.wrap._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_13
+AX	Base	Liu.oddStep._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.oddStep._proof_1_6
+AX	Base	Liu.wrap._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_17
+AX	Base	Liu.noShort._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.noShort._proof_1_1
+AX	Base	Liu.wrap._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_7
+AX	Base	Liu.oddStep._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.oddStep._proof_1_8
+AX	Base	Liu.forceEven._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceEven._proof_1_5
+AX	Base	Liu.atP._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.atP._proof_1_2
+AX	Base	Liu.atP._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.atP._proof_1_3
+AX	Base	Liu.Setup.u	theorem	#[]
+REPLAY	Base	Liu.Setup.u
+AX	Base	Liu.Setup.mk._flat_ctor	definition	#[]
+REPLAY	Base	Liu.Setup.mk._flat_ctor
+AX	Base	Liu.oddStep._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.oddStep._proof_1_1
+AX	Base	Liu.toggle	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.toggle
+AX	Base	Liu.cycleZ	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.cycleZ
+AX	Base	Liu.alt._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.alt._proof_1_1
+AX	Base	Liu.wrap._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_14
+AX	Base	Liu.Grid.minus	theorem	#[propext]
+REPLAY	Base	Liu.Grid.minus
+AX	Base	Liu.oddMiss._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.oddMiss._proof_1_1
+AX	Base	Liu.wrap._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_6
+AX	Base	Liu.wrap._proof_1_19	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_19
+AX	Base	Liu.forceOdd._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_4
+AX	Base	Liu.oddMiss	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.oddMiss
+AX	Base	Liu.early._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.early._proof_1_3
+AX	Base	Liu.wrap._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_8
+AX	Base	Liu.oddStep._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.oddStep._proof_1_7
+AX	Base	Liu.early._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.early._proof_1_2
+AX	Base	Liu.forceOdd._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceOdd._proof_1_9
+AX	Base	Liu.toggle._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.toggle._proof_1_3
+AX	Base	Liu.wrap._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_15
+AX	Base	Liu.cycleZ._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.cycleZ._proof_1_3
+AX	Base	Liu.forceEven._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.forceEven._proof_1_6
+AX	Base	Liu.toggle._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.toggle._proof_1_2
+AX	Base	Liu.cycleZ._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.cycleZ._proof_1_2
+AX	Base	Liu.early._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.early._proof_1_8
+AX	Base	Liu.Grid	definition	#[]
+REPLAY	Base	Liu.Grid
+AX	Base	Liu.Grid.plus	theorem	#[propext]
+REPLAY	Base	Liu.Grid.plus
+AX	Base	Liu.wrap._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_2
+AX	Base	Liu.afterB	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.afterB
+AX	Base	Liu.Grid.order._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.Grid.order._proof_1_2
+AX	Base	Liu.low_iff._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.low_iff._proof_1_1
+AX	Base	Liu.wrap._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_3
+AX	Base	Liu.wrap._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_5
+AX	Base	Liu.Setup.casesOn	definition	#[]
+REPLAY	Base	Liu.Setup.casesOn
+AX	Base	Liu.wrap._proof_1_18	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.wrap._proof_1_18
+AX	Base	Liu.early	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.early
+AX	Base	Liu.splitGrid._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.splitGrid._proof_1_2
+AX	Base	Liu.beginN._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.beginN._proof_1_2
+AX	Base	Liu.hit._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.hit._proof_1_1
+AX	Base	Liu.atP._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.atP._proof_1_4
+AX	Base	Liu.grid0	theorem	#[propext]
+REPLAY	Base	Liu.grid0
+AX	Base	Liu.low_iff	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.low_iff
+AX	Base	Liu.oddStep._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.oddStep._proof_1_4
+AX	Base	Liu.forceEven	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Base	Liu.forceEven
+AX	Base	Liu.Setup.rec	recursor	#[]
+REPLAY	Base	Liu.Setup.rec
+AX	Base	Liu.splitGrid._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.splitGrid._proof_1_1
+AX	Base	Liu.beginN._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Base	Liu.beginN._proof_1_1
+AX	Rigid	Liu.earlyZ	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rigid	Liu.earlyZ
+AX	Rigid	Liu.oddTail._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_6
+AX	Rigid	Liu.forceC._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.forceC._proof_1_6
+AX	Rigid	Liu.smallB._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallB._proof_1_3
+AX	Rigid	Liu.smallB._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallB._proof_1_2
+AX	Rigid	Liu.smallB._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallB._proof_1_5
+AX	Rigid	Liu.mirror._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.mirror._proof_1_2
+AX	Rigid	Liu.evenTail._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_8
+AX	Rigid	Liu.evenA._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_15
+AX	Rigid	Liu.shortTail	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rigid	Liu.shortTail
+AX	Rigid	Liu.evenCentral._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_6
+AX	Rigid	Liu.evenA._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_3
+AX	Rigid	Liu.oddA._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_9
+AX	Rigid	Liu.evenA._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_2
+AX	Rigid	Liu.evenTail._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_2
+AX	Rigid	Liu.evenTail._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_3
+AX	Rigid	Liu.smallB	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rigid	Liu.smallB
+AX	Rigid	Liu.oddA._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_4
+AX	Rigid	Liu.evenTail._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_11
+AX	Rigid	Liu.forceC._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.forceC._proof_1_5
+AX	Rigid	Liu.oddTail._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_5
+AX	Rigid	Liu.evenCentral._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_15
+AX	Rigid	Liu.oddTail._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_13
+AX	Rigid	Liu.oddCentral._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddCentral._proof_1_4
+AX	Rigid	Liu.evenTail._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_9
+AX	Rigid	Liu.oddTail._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_15
+AX	Rigid	Liu.evenCentral._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_5
+AX	Rigid	Liu.evenCentral._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_13
+AX	Rigid	Liu.smallB._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallB._proof_1_4
+AX	Rigid	Liu.oddTail._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_14
+AX	Rigid	Liu.evenCentral._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_7
+AX	Rigid	Liu.smallA._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallA._proof_1_4
+AX	Rigid	Liu.oddTail	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rigid	Liu.oddTail
+AX	Rigid	Liu.smallA._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallA._proof_1_1
+AX	Rigid	Liu.evenA._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_13
+AX	Rigid	Liu.forceC	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rigid	Liu.forceC
+AX	Rigid	Liu.evenCentral._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_14
+AX	Rigid	Liu.evenA._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_10
+AX	Rigid	Liu.evenA._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_16
+AX	Rigid	Liu.oddA._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_11
+AX	Rigid	Liu.oddCentral._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddCentral._proof_1_9
+AX	Rigid	Liu.evenA._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_12
+AX	Rigid	Liu.oddTail._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_7
+AX	Rigid	Liu.evenTail._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_4
+AX	Rigid	Liu.oddA._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_3
+AX	Rigid	Liu.evenA._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_9
+AX	Rigid	Liu.oddA._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_2
+AX	Rigid	Liu.oddCentral._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddCentral._proof_1_10
+AX	Rigid	Liu.evenCentral._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_1
+AX	Rigid	Liu.evenCentral._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_8
+AX	Rigid	Liu.oddA._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_12
+AX	Rigid	Liu.oddCentral._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddCentral._proof_1_3
+AX	Rigid	Liu.evenA._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_11
+AX	Rigid	Liu.oddA._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_10
+AX	Rigid	Liu.oddA._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_16
+AX	Rigid	Liu.oddCentral._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddCentral._proof_1_2
+AX	Rigid	Liu.evenCentral._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_10
+AX	Rigid	Liu.evenCentral._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_16
+AX	Rigid	Liu.oddCentral._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddCentral._proof_1_1
+AX	Rigid	Liu.evenCentral._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_12
+AX	Rigid	Liu.oddA._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_8
+AX	Rigid	Liu.evenA._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_14
+AX	Rigid	Liu.smallB._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallB._proof_1_7
+AX	Rigid	Liu.smallA	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rigid	Liu.smallA
+AX	Rigid	Liu.evenCentral._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_3
+AX	Rigid	Liu.evenA._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_6
+AX	Rigid	Liu.evenCentral._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_2
+AX	Rigid	Liu.oddA._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_1
+AX	Rigid	Liu.oddCentral._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddCentral._proof_1_8
+AX	Rigid	Liu.oddCentral._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddCentral._proof_1_6
+AX	Rigid	Liu.oddA._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_14
+AX	Rigid	Liu.evenCentral	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral
+AX	Rigid	Liu.evenA._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_8
+AX	Rigid	Liu.smallA._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallA._proof_1_5
+AX	Rigid	Liu.evenCentral._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_11
+AX	Rigid	Liu.evenTail._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_15
+AX	Rigid	Liu.shortTail._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.shortTail._proof_1_1
+AX	Rigid	Liu.smallA._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallA._proof_1_2
+AX	Rigid	Liu.smallA._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallA._proof_1_3
+AX	Rigid	Liu.oddTail._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_11
+AX	Rigid	Liu.evenTail._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_5
+AX	Rigid	Liu.oddA._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_7
+AX	Rigid	Liu.evenA._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_5
+AX	Rigid	Liu.evenA._proof_1_18	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_18
+AX	Rigid	Liu.evenTail	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rigid	Liu.evenTail
+AX	Rigid	Liu.smallA._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallA._proof_1_6
+AX	Rigid	Liu.oddA._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_13
+AX	Rigid	Liu.oddCentral._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddCentral._proof_1_5
+AX	Rigid	Liu.forceC._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.forceC._proof_1_4
+AX	Rigid	Liu.evenTail._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_7
+AX	Rigid	Liu.oddTail._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_4
+AX	Rigid	Liu.oddA._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_5
+AX	Rigid	Liu.evenTail._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_6
+AX	Rigid	Liu.evenTail._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_14
+AX	Rigid	Liu.oddA._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_15
+AX	Rigid	Liu.smallA._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallA._proof_1_7
+AX	Rigid	Liu.evenCentral._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_4
+AX	Rigid	Liu.evenTail._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_1
+AX	Rigid	Liu.evenA	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rigid	Liu.evenA
+AX	Rigid	Liu.evenA._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_1
+AX	Rigid	Liu.oddA._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddA._proof_1_6
+AX	Rigid	Liu.evenCentral._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenCentral._proof_1_9
+AX	Rigid	Liu.evenTail._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_12
+AX	Rigid	Liu.oddCentral	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rigid	Liu.oddCentral
+AX	Rigid	Liu.evenTail._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_10
+AX	Rigid	Liu.evenA._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_4
+AX	Rigid	Liu.mirror._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.mirror._proof_1_1
+AX	Rigid	Liu.evenTail._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenTail._proof_1_13
+AX	Rigid	Liu.oddCentral._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddCentral._proof_1_7
+AX	Rigid	Liu.oddTail._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_9
+AX	Rigid	Liu.smallB._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallB._proof_1_1
+AX	Rigid	Liu.evenA._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_17
+AX	Rigid	Liu.oddTail._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_10
+AX	Rigid	Liu.oddTail._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_16
+AX	Rigid	Liu.oddTail._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_12
+AX	Rigid	Liu.evenA._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.evenA._proof_1_7
+AX	Rigid	Liu.forceC._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.forceC._proof_1_3
+AX	Rigid	Liu.oddTail._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_2
+AX	Rigid	Liu.smallB._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.smallB._proof_1_6
+AX	Rigid	Liu.forceC._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.forceC._proof_1_2
+AX	Rigid	Liu.oddTail._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_3
+AX	Rigid	Liu.mirror	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rigid	Liu.mirror
+AX	Rigid	Liu.forceC._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.forceC._proof_1_1
+AX	Rigid	Liu.oddTail._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_1
+AX	Rigid	Liu.oddTail._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Rigid	Liu.oddTail._proof_1_8
+AX	Rigid	Liu.oddA	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Rigid	Liu.oddA
+AX	Edges	Liu.additiveEven._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_11
+AX	Edges	Liu.additiveEven	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Edges	Liu.additiveEven
+AX	Edges	Liu.harmC._proof_1_20	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_20
+AX	Edges	Liu.harmC._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_7
+AX	Edges	Liu.harmC._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_17
+AX	Edges	Liu.harmB._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_9
+AX	Edges	Liu.harmC._proof_1_22	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_22
+AX	Edges	Liu.harmonicEarly._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmonicEarly._proof_1_2
+AX	Edges	Liu.harmonicEarly._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmonicEarly._proof_1_3
+AX	Edges	Liu.harmC._proof_1_24	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_24
+AX	Edges	Liu.gap_last._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_6
+AX	Edges	Liu.runOdd._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.runOdd._proof_1_6
+AX	Edges	Liu.harmB._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_14
+AX	Edges	Liu.runOdd._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.runOdd._proof_1_8
+AX	Edges	Liu.harmB._proof_1_32	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_32
+AX	Edges	Liu.harmB._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_1
+AX	Edges	Liu.harmB._proof_1_26	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_26
+AX	Edges	Liu.gap_last._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_15
+AX	Edges	Liu.runOdd._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.runOdd._proof_1_1
+AX	Edges	Liu.harmC._proof_1_23	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_23
+AX	Edges	Liu.harmB._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_8
+AX	Edges	Liu.harmC._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_10
+AX	Edges	Liu.harmC._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_16
+AX	Edges	Liu.harmC._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_12
+AX	Edges	Liu.gap_last._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_5
+AX	Edges	Liu.harmB._proof_1_31	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_31
+AX	Edges	Liu.harmC._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_3
+AX	Edges	Liu.harmC._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_2
+AX	Edges	Liu.gap_last._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_13
+AX	Edges	Liu.additiveEven._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_4
+AX	Edges	Liu.harmB._proof_1_30	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_30
+AX	Edges	Liu.runOdd._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.runOdd._proof_1_7
+AX	Edges	Liu.harmC	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Edges	Liu.harmC
+AX	Edges	Liu.harmC._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_11
+AX	Edges	Liu.gap_last._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_7
+AX	Edges	Liu.additiveEven._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_9
+AX	Edges	Liu.harmC._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_6
+AX	Edges	Liu.harmC._proof_1_19	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_19
+AX	Edges	Liu.gap_last._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_14
+AX	Edges	Liu.harmonicEarly._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmonicEarly._proof_1_10
+AX	Edges	Liu.gap_last._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_1
+AX	Edges	Liu.harmonicEarly._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmonicEarly._proof_1_9
+AX	Edges	Liu.harmB._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_15
+AX	Edges	Liu.gap_last._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_8
+AX	Edges	Liu.harmonicEarly._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmonicEarly._proof_1_11
+AX	Edges	Liu.gap_last._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_12
+AX	Edges	Liu.harmC._proof_1_18	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_18
+AX	Edges	Liu.runOdd._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.runOdd._proof_1_4
+AX	Edges	Liu.harmC._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_5
+AX	Edges	Liu.gap_last._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_10
+AX	Edges	Liu.gap_last._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_16
+AX	Edges	Liu.gap_last._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_2
+AX	Edges	Liu.gap_last._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_3
+AX	Edges	Liu.harmonicEarly._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmonicEarly._proof_1_6
+AX	Edges	Liu.harmB._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_4
+AX	Edges	Liu.harmC._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_13
+AX	Edges	Liu.harmC._proof_1_21	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_21
+AX	Edges	Liu.gap_last._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_11
+AX	Edges	Liu.harmB._proof_1_20	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_20
+AX	Edges	Liu.gap_last	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Edges	Liu.gap_last
+AX	Edges	Liu.harmonicEarly._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmonicEarly._proof_1_8
+AX	Edges	Liu.harmC._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_9
+AX	Edges	Liu.harmB._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_7
+AX	Edges	Liu.harmB._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_17
+AX	Edges	Liu.additiveEven._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_6
+AX	Edges	Liu.harmB._proof_1_22	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_22
+AX	Edges	Liu.harmB._proof_1_24	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_24
+AX	Edges	Liu.harmonicEarly._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmonicEarly._proof_1_5
+AX	Edges	Liu.harmC._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_14
+AX	Edges	Liu.harmB._proof_1_29	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_29
+AX	Edges	Liu.additiveEven._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_15
+AX	Edges	Liu.harmC._proof_1_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_1
+AX	Edges	Liu.harmC._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_8
+AX	Edges	Liu.harmB._proof_1_23	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_23
+AX	Edges	Liu.harmB._proof_1_28	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_28
+AX	Edges	Liu.additiveEven._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_5
+AX	Edges	Liu.runOdd._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.runOdd._proof_1_3
+AX	Edges	Liu.runOdd._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.runOdd._proof_1_2
+AX	Edges	Liu.harmB._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_12
+AX	Edges	Liu.harmB._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_10
+AX	Edges	Liu.harmB._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_16
+AX	Edges	Liu.additiveEven._proof_1_18	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_18
+AX	Edges	Liu.gap_last._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_4
+AX	Edges	Liu.harmB._proof_1_3	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_3
+AX	Edges	Liu.harmB._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_2
+AX	Edges	Liu.additiveEven._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_13
+AX	Edges	Liu.runOdd._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.runOdd._proof_1_9
+AX	Edges	Liu.harmB._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_11
+AX	Edges	Liu.harmB	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Edges	Liu.harmB
+AX	Edges	Liu.harmonicEarly._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmonicEarly._proof_1_1
+AX	Edges	Liu.harmonicEarly	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Edges	Liu.harmonicEarly
+AX	Edges	Liu.additiveEven._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_7
+AX	Edges	Liu.gap_last._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.gap_last._proof_1_9
+AX	Edges	Liu.additiveEven._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_17
+AX	Edges	Liu.harmonicEarly._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmonicEarly._proof_1_4
+AX	Edges	Liu.harmB._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_6
+AX	Edges	Liu.harmB._proof_1_19	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_19
+AX	Edges	Liu.additiveEven._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_14
+AX	Edges	Liu.harmC._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_15
+AX	Edges	Liu.additiveEven._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_1
+AX	Edges	Liu.harmonicEarly._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmonicEarly._proof_1_7
+AX	Edges	Liu.harmB._proof_1_25	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_25
+AX	Edges	Liu.additiveEven._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_8
+AX	Edges	Liu.runOdd	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Edges	Liu.runOdd
+AX	Edges	Liu.additiveEven._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_12
+AX	Edges	Liu.additiveEven._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_10
+AX	Edges	Liu.additiveEven._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_16
+AX	Edges	Liu.harmB._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_5
+AX	Edges	Liu.harmB._proof_1_18	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_18
+AX	Edges	Liu.additiveEven._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_3
+AX	Edges	Liu.harmC._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmC._proof_1_4
+AX	Edges	Liu.harmB._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_13
+AX	Edges	Liu.harmB._proof_1_21	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_21
+AX	Edges	Liu.harmB._proof_1_27	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.harmB._proof_1_27
+AX	Edges	Liu.additiveEven._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.additiveEven._proof_1_2
+AX	Edges	Liu.runOdd._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Edges	Liu.runOdd._proof_1_5
+AX	Angles	Liu.oddPairB._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_5
+AX	Angles	Liu.oddPairA._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairA._proof_1_5
+AX	Angles	Liu.smallPairA._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairA._proof_1_4
+AX	Angles	Liu.oddPairB._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_3
+AX	Angles	Liu.oddPairB._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_2
+AX	Angles	Liu.oddPairA._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairA._proof_1_2
+AX	Angles	Liu.oddPairA._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairA._proof_1_3
+AX	Angles	Liu.oddPairB._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_15
+AX	Angles	Liu.evenPairB._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_11
+AX	Angles	Liu.smallPairB._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairB._proof_1_5
+AX	Angles	Liu.oddPairB._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_8
+AX	Angles	Liu.evenPairA._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairA._proof_1_4
+AX	Angles	Liu.oddPairB._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_6
+AX	Angles	Liu.oddPairA._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairA._proof_1_6
+AX	Angles	Liu.smallPairB	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Angles	Liu.smallPairB
+AX	Angles	Liu.oddPairB._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_14
+AX	Angles	Liu.evenPairB._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_4
+AX	Angles	Liu.smallPairA._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairA._proof_1_9
+AX	Angles	Liu.oddPairB._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_7
+AX	Angles	Liu.oddPairB._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_17
+AX	Angles	Liu.smallPairA._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairA._proof_1_2
+AX	Angles	Liu.smallPairA._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairA._proof_1_3
+AX	Angles	Liu.smallPairB._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairB._proof_1_1
+AX	Angles	Liu.oddPairB._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_13
+AX	Angles	Liu.evenPairA._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairA._proof_1_5
+AX	Angles	Liu.smallPairA._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairA._proof_1_8
+AX	Angles	Liu.evenPairA._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairA._proof_1_2
+AX	Angles	Liu.evenPairB._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_9
+AX	Angles	Liu.smallPairA	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Angles	Liu.smallPairA
+AX	Angles	Liu.evenPairA._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairA._proof_1_3
+AX	Angles	Liu.evenPairB._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_10
+AX	Angles	Liu.evenPairB._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_12
+AX	Angles	Liu.evenPairB._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_16
+AX	Angles	Liu.evenPairB._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_2
+AX	Angles	Liu.evenPairB._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_3
+AX	Angles	Liu.evenPairA._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairA._proof_1_6
+AX	Angles	Liu.evenPairB._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_1
+AX	Angles	Liu.evenPairB._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_8
+AX	Angles	Liu.evenPairA._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairA._proof_1_1
+AX	Angles	Liu.evenPairB._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_6
+AX	Angles	Liu.evenPairB._proof_1_19	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_19
+AX	Angles	Liu.smallPairA._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairA._proof_1_10
+AX	Angles	Liu.smallPairA._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairA._proof_1_1
+AX	Angles	Liu.smallPairB._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairB._proof_1_2
+AX	Angles	Liu.smallPairB._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairB._proof_1_3
+AX	Angles	Liu.SmallAngleB	definition	#[]
+REPLAY	Angles	Liu.SmallAngleB
+AX	Angles	Liu.evenPairB._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_5
+AX	Angles	Liu.evenPairB._proof_1_18	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_18
+AX	Angles	Liu.evenPairB._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_13
+AX	Angles	Liu.smallPairA._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairA._proof_1_6
+AX	Angles	Liu.oddPairB._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_11
+AX	Angles	Liu.evenPairB._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_15
+AX	Angles	Liu.smallPairA._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairA._proof_1_7
+AX	Angles	Liu.oddPairB._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_9
+AX	Angles	Liu.oddPairB._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_10
+AX	Angles	Liu.oddPairB._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_12
+AX	Angles	Liu.oddPairB._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_16
+AX	Angles	Liu.oddPairA._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairA._proof_1_4
+AX	Angles	Liu.smallPairA._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairA._proof_1_5
+AX	Angles	Liu.evenPairB._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_14
+AX	Angles	Liu.oddPairB._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_4
+AX	Angles	Liu.oddPairB._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairB._proof_1_1
+AX	Angles	Liu.evenPairB	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Angles	Liu.evenPairB
+AX	Angles	Liu.oddPairA._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.oddPairA._proof_1_1
+AX	Angles	Liu.evenPairB._proof_1_20	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_20
+AX	Angles	Liu.AngleB	definition	#[]
+REPLAY	Angles	Liu.AngleB
+AX	Angles	Liu.SmallAngleA	definition	#[]
+REPLAY	Angles	Liu.SmallAngleA
+AX	Angles	Liu.evenPairB._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_7
+AX	Angles	Liu.smallPairB._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.smallPairB._proof_1_4
+AX	Angles	Liu.evenPairB._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Angles	Liu.evenPairB._proof_1_17
+AX	Angles	Liu.AngleA	definition	#[]
+REPLAY	Angles	Liu.AngleA
+AX	Angles	Liu.evenPairA	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Angles	Liu.evenPairA
+AX	Angles	Liu.oddPairB	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Angles	Liu.oddPairB
+AX	Angles	Liu.oddPairA	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Angles	Liu.oddPairA
+AX	Band	Liu.Pack	definition	#[]
+REPLAY	Band	Liu.Pack
+AX	Band	Liu.bandWin._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandWin._proof_1_10
+AX	Band	Liu.bandWin._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandWin._proof_1_12
+AX	Band	Liu.touchIff._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.touchIff._proof_1_6
+AX	Band	Liu.Band.pa	theorem	#[]
+REPLAY	Band	Liu.Band.pa
+AX	Band	Liu.Band.s	theorem	#[]
+REPLAY	Band	Liu.Band.s
+AX	Band	Liu.bandValue._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_5
+AX	Band	Liu.bandWin._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandWin._proof_1_1
+AX	Band	Liu.bandValue	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Band	Liu.bandValue
+AX	Band	Liu.bandLow._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandLow._proof_1_1
+AX	Band	Liu.touchIff._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.touchIff._proof_1_2
+AX	Band	Liu.touchIff._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.touchIff._proof_1_3
+AX	Band	Liu.bandValue._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_7
+AX	Band	Liu.bandWin._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandWin._proof_1_6
+AX	Band	Liu.fromPack._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_3
+AX	Band	Liu.Touch	definition	#[]
+REPLAY	Band	Liu.Touch
+AX	Band	Liu.bandWin._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandWin._proof_1_7
+AX	Band	Liu.bandValue._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_6
+AX	Band	Liu.fromPack._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_2
+AX	Band	Liu.fromPack._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_10
+AX	Band	Liu.fromPack._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_16
+AX	Band	Liu.bandOne	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Band	Liu.bandOne
+AX	Band	Liu.bandOne._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandOne._proof_1_1
+AX	Band	Liu.fromPack._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_12
+AX	Band	Liu.Band.cl	theorem	#[]
+REPLAY	Band	Liu.Band.cl
+AX	Band	Liu.bandValue._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_1
+AX	Band	Liu.fromPack._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_9
+AX	Band	Liu.bandWin._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandWin._proof_1_5
+AX	Band	Liu.bandValue._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_12
+AX	Band	Liu.Band.recOn	definition	#[]
+REPLAY	Band	Liu.Band.recOn
+AX	Band	Liu.bandValue._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_10
+AX	Band	Liu.fromPack._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_14
+AX	Band	Liu.touchIff._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.touchIff._proof_1_7
+AX	Band	Liu.bandValue._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_13
+AX	Band	Liu.Band.grid	theorem	#[]
+REPLAY	Band	Liu.Band.grid
+AX	Band	Liu.touchIff._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.touchIff._proof_1_4
+AX	Band	Liu.Band.br	theorem	#[]
+REPLAY	Band	Liu.Band.br
+AX	Band	Liu.fromPack	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Band	Liu.fromPack
+AX	Band	Liu.Band.ab	theorem	#[]
+REPLAY	Band	Liu.Band.ab
+AX	Band	Liu.Band.len	theorem	#[]
+REPLAY	Band	Liu.Band.len
+AX	Band	Liu.fromPack._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_13
+AX	Band	Liu.bandLow._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandLow._proof_1_4
+AX	Band	Liu.fromPack._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_5
+AX	Band	Liu.Band.big	theorem	#[]
+REPLAY	Band	Liu.Band.big
+AX	Band	Liu.bandWin._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandWin._proof_1_4
+AX	Band	Liu.Band.mk._flat_ctor	definition	#[]
+REPLAY	Band	Liu.Band.mk._flat_ctor
+AX	Band	Liu.bandValue._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_8
+AX	Band	Liu.fromPack._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_11
+AX	Band	Liu.touchAny	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Band	Liu.touchAny
+AX	Band	Liu.bandValue._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_2
+AX	Band	Liu.bandValue._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_3
+AX	Band	Liu.fromPack._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_6
+AX	Band	Liu.bandOne._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandOne._proof_1_3
+AX	Band	Liu.bandValue._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_11
+AX	Band	Liu.bandOne._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandOne._proof_1_2
+AX	Band	Liu.leftRoom	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.leftRoom
+AX	Band	Liu.fromPack._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_8
+AX	Band	Liu.Band.bl	theorem	#[]
+REPLAY	Band	Liu.Band.bl
+AX	Band	Liu.bandValue._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_9
+AX	Band	Liu.fromPack._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_1
+AX	Band	Liu.bandWin._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandWin._proof_1_9
+AX	Band	Liu.touchIff._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.touchIff._proof_1_8
+AX	Band	Liu.bandLow._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandLow._proof_1_2
+AX	Band	Liu.touchIff	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Band	Liu.touchIff
+AX	Band	Liu.bandWin._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandWin._proof_1_11
+AX	Band	Liu.Band.side	theorem	#[]
+REPLAY	Band	Liu.Band.side
+AX	Band	Liu.bandLow._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandLow._proof_1_3
+AX	Band	Liu.touchIff._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.touchIff._proof_1_1
+AX	Band	Liu.bandWin._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandWin._proof_1_3
+AX	Band	Liu.bandWin._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandWin._proof_1_2
+AX	Band	Liu.fromPack._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_7
+AX	Band	Liu.bandLow	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Band	Liu.bandLow
+AX	Band	Liu.Band.bc	theorem	#[]
+REPLAY	Band	Liu.Band.bc
+AX	Band	Liu.bandWin._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandWin._proof_1_8
+AX	Band	Liu.touchIff._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.touchIff._proof_1_9
+AX	Band	Liu.bandValue._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandValue._proof_1_4
+AX	Band	Liu.Band.cr	theorem	#[]
+REPLAY	Band	Liu.Band.cr
+AX	Band	Liu.Band.rec	recursor	#[]
+REPLAY	Band	Liu.Band.rec
+AX	Band	Liu.Band.per	theorem	#[]
+REPLAY	Band	Liu.Band.per
+AX	Band	Liu.bandWin	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Band	Liu.bandWin
+AX	Band	Liu.bandOne._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.bandOne._proof_1_4
+AX	Band	Liu.touchIff._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.touchIff._proof_1_5
+AX	Band	Liu.fromPack._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_15
+AX	Band	Liu.Band	inductive	#[]
+REPLAY	Band	Liu.Band
+AX	Band	Liu.Band.mk	constructor	#[]
+REPLAY	Band	Liu.Band.mk
+AX	Band	Liu.fromPack._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Band	Liu.fromPack._proof_1_4
+AX	Band	Liu.Band.casesOn	definition	#[]
+REPLAY	Band	Liu.Band.casesOn
+AX	Compress	Liu.wide._proof_1_23	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_23
+AX	Compress	Liu.fiveBand._proof_1_11	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_11
+AX	Compress	Liu.fiveBand	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.fiveBand
+AX	Compress	Liu.residue._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.residue._proof_1_4
+AX	Compress	Liu.highDom	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.highDom
+AX	Compress	Liu.wide._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_15
+AX	Compress	Liu.wide._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_2
+AX	Compress	Liu.complement._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.complement._proof_1_3
+AX	Compress	Liu.complement._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.complement._proof_1_2
+AX	Compress	Liu.residue._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.residue._proof_1_1
+AX	Compress	Liu.lowDom	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.lowDom
+AX	Compress	Liu.leastNat	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.leastNat
+AX	Compress	Liu.wide._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_3
+AX	Compress	Liu.thin._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.thin._proof_1_5
+AX	Compress	Liu.wide._proof_1_20	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_20
+AX	Compress	Liu.lowDom._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.lowDom._proof_1_1
+AX	Compress	Liu.highDom._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.highDom._proof_1_6
+AX	Compress	Liu.wide._proof_1_22	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_22
+AX	Compress	Liu.Five	definition	#[]
+REPLAY	Compress	Liu.Five
+AX	Compress	Liu.wide._proof_1_24	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_24
+AX	Compress	Liu.fiveBand._proof_1_4	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_4
+AX	Compress	Liu.residue._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.residue._proof_1_5
+AX	Compress	Liu.thin	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.thin
+AX	Compress	Liu.fiveBand._proof_1_9	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_9
+AX	Compress	Liu.thin._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.thin._proof_1_4
+AX	Compress	Liu.wide._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_13
+AX	Compress	Liu.wide._proof_1_21	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_21
+AX	Compress	Liu.highDom._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.highDom._proof_1_3
+AX	Compress	Liu.highDom._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.highDom._proof_1_2
+AX	Compress	Liu.highDom._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.highDom._proof_1_5
+AX	Compress	Liu.wide._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_10
+AX	Compress	Liu.wide._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_16
+AX	Compress	Liu.complement._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.complement._proof_1_10
+AX	Compress	Liu.wide._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_12
+AX	Compress	Liu.wide._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_9
+AX	Compress	Liu.residue._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.residue._proof_1_6
+AX	Compress	Liu.lowDom._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.lowDom._proof_1_5
+AX	Compress	Liu.complement._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.complement._proof_1_9
+AX	Compress	Liu.complement._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.complement._proof_1_11
+AX	Compress	Liu.Five.eq_1	theorem	#[]
+REPLAY	Compress	Liu.Five.eq_1
+AX	Compress	Liu.fiveSize	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.fiveSize
+AX	Compress	Liu.wide._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_14
+AX	Compress	Liu.complement._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.complement._proof_1_6
+AX	Compress	Liu.wide._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_6
+AX	Compress	Liu.wide._proof_1_19	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_19
+AX	Compress	Liu.complement._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.complement._proof_1_8
+AX	Compress	Liu.wide._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_8
+AX	Compress	Liu.highDom._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.highDom._proof_1_1
+AX	Compress	Liu.highDom._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.highDom._proof_1_4
+AX	Compress	Liu.fiveBand._proof_1_6	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_6
+AX	Compress	Liu.thin._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.thin._proof_1_2
+AX	Compress	Liu.greatestNat	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.greatestNat
+AX	Compress	Liu.thin._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.thin._proof_1_3
+AX	Compress	Liu.complement._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.complement._proof_1_5
+AX	Compress	Liu.wide._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_5
+AX	Compress	Liu.wide._proof_1_18	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_18
+AX	Compress	Liu.lowDom._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.lowDom._proof_1_2
+AX	Compress	Liu.lowDom._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.lowDom._proof_1_3
+AX	Compress	Liu.greatestNat._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.greatestNat._proof_1_1
+AX	Compress	Liu.residue	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.residue
+AX	Compress	Liu.fiveBand._proof_1_5	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_5
+AX	Compress	Liu.fiveBand._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_13
+AX	Compress	Liu.fiveBand._proof_1_7	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_7
+AX	Compress	Liu.residue._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.residue._proof_1_3
+AX	Compress	Liu.complement	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.complement
+AX	Compress	Liu.wide._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_1
+AX	Compress	Liu.residue._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.residue._proof_1_2
+AX	Compress	Liu.complement._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.complement._proof_1_1
+AX	Compress	Liu.wide	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.wide
+AX	Compress	Liu.complement._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.complement._proof_1_4
+AX	Compress	Liu.wide._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_4
+AX	Compress	Liu.wide._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_7
+AX	Compress	Liu.fiveBand._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_1
+AX	Compress	Liu.wide._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.wide._proof_1_17
+AX	Compress	Liu.makePack	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.makePack
+AX	Compress	Liu.complement._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.complement._proof_1_7
+AX	Compress	Liu.lowDom._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.lowDom._proof_1_4
+AX	Compress	Liu.fiveBand._proof_1_8	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_8
+AX	Compress	Liu.fiveBand._proof_1_10	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_10
+AX	Compress	Liu.fiveBand._proof_1_12	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_12
+AX	Compress	Liu.thin._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.thin._proof_1_6
+AX	Compress	Liu.fiveBand._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_2
+AX	Compress	Liu.fiveBand._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Compress	Liu.fiveBand._proof_1_3
+AX	Main	Liu.tooClose._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_6
+AX	Main	Liu.periodLarge	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.periodLarge
+AX	Main	Liu.reduceCases._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_6
+AX	Main	Liu.reduceCases._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_11
+AX	Main	Liu.tooClose._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_5
+AX	Main	Liu.reduceCases._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_2
+AX	Main	Liu.reduceCases._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_3
+AX	Main	Liu.tooClose._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_13
+AX	Main	Liu.reduceCases._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_10
+AX	Main	Liu.reduceCases._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_16
+AX	Main	Liu.reduceCases._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_12
+AX	Main	Liu.tooClose._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_15
+AX	Main	Liu.tooClose._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_14
+AX	Main	Liu.periodLarge._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.periodLarge._proof_1_3
+AX	Main	Liu.reduceCases._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_17
+AX	Main	Liu.tooClose	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Main	Liu.tooClose
+AX	Main	Liu.reduceCases._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_7
+AX	Main	Liu.tooClose._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_7
+AX	Main	Liu.Cases	definition	#[]
+REPLAY	Main	Liu.Cases
+AX	Main	Liu.reduceCases._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_4
+AX	Main	Liu.periodLarge._simp_1_2	theorem	#[propext]
+REPLAY	Main	Liu.periodLarge._simp_1_2
+AX	Main	Liu.reduceCases._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_15
+AX	Main	Liu.upper	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Main	Liu.upper
+AX	Main	Liu.tooClose._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_11
+AX	Main	Liu.tooClose._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_4
+AX	Main	Liu.reduceCases._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_8
+AX	Main	Liu.reduceCases._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_1
+AX	Main	Liu.reduceCases	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Main	Liu.reduceCases
+AX	Main	Liu.reduceCases._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_14
+AX	Main	Liu.Classification	definition	#[]
+REPLAY	Main	Liu.Classification
+AX	Main	Liu.periodLarge._simp_1_1	theorem	#[propext]
+REPLAY	Main	Liu.periodLarge._simp_1_1
+AX	Main	Liu.reduceCases._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_9
+AX	Main	Liu.tooClose._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_9
+AX	Main	Liu.tooClose._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_10
+AX	Main	Liu.tooClose._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_16
+AX	Main	Liu.reduceCases._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_13
+AX	Main	Liu.tooClose._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_12
+AX	Main	Liu.reduceCases._proof_1_18	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_18
+AX	Main	Liu.tooClose._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_2
+AX	Main	Liu.tooClose._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_3
+AX	Main	Liu.reduceCases._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.reduceCases._proof_1_5
+AX	Main	Liu.tooClose._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_1
+AX	Main	Liu.tooClose._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Main	Liu.tooClose._proof_1_8
+AX	Sharp	Liu.noEqual._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.noEqual._proof_1_1
+AX	Sharp	Liu.cardFive._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.cardFive._proof_1_2
+AX	Sharp	Liu.exactPeriod._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.exactPeriod._proof_1_4
+AX	Sharp	Liu.cyclicSG._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.cyclicSG._proof_1_7
+AX	Sharp	Liu.minThree._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.minThree._proof_1_3
+AX	Sharp	Liu.exactPeriod._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.exactPeriod._proof_1_1
+AX	Sharp	Liu.minThree._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.minThree._proof_1_2
+AX	Sharp	Liu.shortRule	definition	#[]
+REPLAY	Sharp	Liu.shortRule
+AX	Sharp	Liu.minFive._proof_1_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.minFive._proof_1_1
+AX	Sharp	Liu.cardFive	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.cardFive
+AX	Sharp	Liu.cyclicSG._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.cyclicSG._proof_1_5
+AX	Sharp	Liu.sharp	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.sharp
+AX	Sharp	Liu.commonCover._proof_1_8	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_8
+AX	Sharp	Liu.commonCover	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover
+AX	Sharp	Liu.seq	definition	#[]
+REPLAY	Sharp	Liu.seq
+AX	Sharp	Liu.commonCover._proof_1_1	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_1
+AX	Sharp	Liu.cyclic	definition	#[]
+REPLAY	Sharp	Liu.cyclic
+AX	Sharp	Liu.height3._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.height3._proof_1_5
+AX	Sharp	Liu.commonCover._proof_1_14	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_14
+AX	Sharp	Liu.exactPeriod._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.exactPeriod._proof_1_5
+AX	Sharp	Liu.cyclicSG._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.cyclicSG._proof_1_6
+AX	Sharp	Liu.seqStart	theorem	#[propext]
+REPLAY	Sharp	Liu.seqStart
+AX	Sharp	Liu.minFive._proof_1_5	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.minFive._proof_1_5
+AX	Sharp	Liu.commonCover._proof_1_9	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_9
+AX	Sharp	Liu.height3._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.height3._proof_1_6
+AX	Sharp	Liu.indispensable._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.indispensable._proof_1_1
+AX	Sharp	Liu.exactPeriod._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.exactPeriod._proof_1_8
+AX	Sharp	Liu.exactPeriod._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.exactPeriod._proof_1_6
+AX	Sharp	Liu.commonCover._proof_1_13	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_13
+AX	Sharp	Liu.noEqual	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.noEqual
+AX	Sharp	Liu.cell	definition	#[]
+REPLAY	Sharp	Liu.cell
+AX	Sharp	Liu.realizes._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.realizes._proof_1_1
+AX	Sharp	Liu.indispensable._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.indispensable._proof_1_6
+AX	Sharp	Liu.commonCover._proof_1_5	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_5
+AX	Sharp	Liu.height3._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.height3._proof_1_1
+AX	Sharp	Liu.realizes._proof_1_3	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.realizes._proof_1_3
+AX	Sharp	Liu.realizes._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.realizes._proof_1_2
+AX	Sharp	Liu.height3._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.height3._proof_1_3
+AX	Sharp	Liu.cyclic.eq_1	theorem	#[]
+REPLAY	Sharp	Liu.cyclic.eq_1
+AX	Sharp	Liu.height3._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.height3._proof_1_2
+AX	Sharp	Liu.cyclicSG	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.cyclicSG
+AX	Sharp	Liu.minThree._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.minThree._proof_1_6
+AX	Sharp	Liu.exactPeriod._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.exactPeriod._proof_1_9
+AX	Sharp	Liu.cyclicPeriod	theorem	#[propext]
+REPLAY	Sharp	Liu.cyclicPeriod
+AX	Sharp	Liu.minFive._proof_1_4	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.minFive._proof_1_4
+AX	Sharp	Liu.exactPeriod._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.exactPeriod._proof_1_10
+AX	Sharp	Liu.indispensable._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.indispensable._proof_1_3
+AX	Sharp	Liu.indispensable._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.indispensable._proof_1_2
+AX	Sharp	Liu.commonCover._proof_1_6	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_6
+AX	Sharp	Liu.indispensable._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.indispensable._proof_1_5
+AX	Sharp	Liu.cyclicSG._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.cyclicSG._proof_1_9
+AX	Sharp	Liu.longRule.eq_1	theorem	#[]
+REPLAY	Sharp	Liu.longRule.eq_1
+AX	Sharp	Liu.noEqual._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.noEqual._proof_1_4
+AX	Sharp	Liu.indispensable	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.indispensable
+AX	Sharp	Liu.commonCover._proof_1_11	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_11
+AX	Sharp	Liu.minThree._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.minThree._proof_1_5
+AX	Sharp	Liu.cyclicSG._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.cyclicSG._proof_1_4
+AX	Sharp	Liu.commonCover._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_2
+AX	Sharp	Liu.commonCover._proof_1_3	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_3
+AX	Sharp	Liu.realizes	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.realizes
+AX	Sharp	Liu.commonCover._proof_1_10	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_10
+AX	Sharp	Liu.commonCover._proof_1_12	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_12
+AX	Sharp	Liu.height3	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.height3
+AX	Sharp	Liu.height3._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.height3._proof_1_4
+AX	Sharp	Liu.exactPeriod	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.exactPeriod
+AX	Sharp	Liu.indispensable._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.indispensable._proof_1_4
+AX	Sharp	Liu.minFive._proof_1_2	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.minFive._proof_1_2
+AX	Sharp	Liu.minFive._proof_1_3	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.minFive._proof_1_3
+AX	Sharp	Liu.minThree	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.minThree
+AX	Sharp	Liu.exactPeriod._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.exactPeriod._proof_1_3
+AX	Sharp	Liu.exactPeriod._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.exactPeriod._proof_1_2
+AX	Sharp	Liu.minThree._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.minThree._proof_1_1
+AX	Sharp	Liu.listLower	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.listLower
+AX	Sharp	Liu.commonCover._proof_1_7	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_7
+AX	Sharp	Liu.minThree._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.minThree._proof_1_4
+AX	Sharp	Liu.minFive	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.minFive
+AX	Sharp	Liu.noEqual._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.noEqual._proof_1_2
+AX	Sharp	Liu.longRule	definition	#[]
+REPLAY	Sharp	Liu.longRule
+AX	Sharp	Liu.noEqual._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.noEqual._proof_1_3
+AX	Sharp	Liu.cyclicSG._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.cyclicSG._proof_1_2
+AX	Sharp	Liu.cyclicSG._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.cyclicSG._proof_1_3
+AX	Sharp	Liu.commonCover._proof_1_4	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Sharp	Liu.commonCover._proof_1_4
+AX	Sharp	Liu.sharp._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.sharp._proof_1_1
+AX	Sharp	Liu.cyclicSG._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.cyclicSG._proof_1_8
+AX	Sharp	Liu.cyclicSG._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.cyclicSG._proof_1_1
+AX	Sharp	Liu.exactPeriod._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Sharp	Liu.exactPeriod._proof_1_7
+AX	Tables	Liu.fromB._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.fromB._proof_1_4
+AX	Tables	Liu.gridScale	theorem	#[propext]
+REPLAY	Tables	Liu.gridScale
+AX	Tables	Liu.fromB._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.fromB._proof_1_1
+AX	Tables	Liu.fromA._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.fromA._proof_1_4
+AX	Tables	Liu.scaleRows	theorem	#[propext]
+REPLAY	Tables	Liu.scaleRows
+AX	Tables	Liu.casesOfRows._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_8
+AX	Tables	Liu.casesOfRows._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_1
+AX	Tables	Liu.casesOfRows	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows
+AX	Tables	Liu.fromB._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.fromB._proof_1_5
+AX	Tables	Liu.casesOfRows._proof_1_14	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_14
+AX	Tables	Liu.ofPublished	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.ofPublished
+AX	Tables	Liu.casesOfRows._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_9
+AX	Tables	Liu.fromA._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.fromA._proof_1_2
+AX	Tables	Liu.decompose._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.decompose._proof_1_1
+AX	Tables	Liu.fromA._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.fromA._proof_1_3
+AX	Tables	Liu.PublishedPeriods	definition	#[]
+REPLAY	Tables	Liu.PublishedPeriods
+AX	Tables	Liu.fromB._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.fromB._proof_1_6
+AX	Tables	Liu.casesOfRows._proof_1_13	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_13
+AX	Tables	Liu.casesOfRows._proof_1_21	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_21
+AX	Tables	Liu.casesOfRows._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_5
+AX	Tables	Liu.casesOfRows._proof_1_18	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_18
+AX	Tables	Liu.decompose._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.decompose._proof_1_2
+AX	Tables	Liu.fromA._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.fromA._proof_1_1
+AX	Tables	Liu.casesOfRows._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_6
+AX	Tables	Liu.casesOfRows._proof_1_19	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_19
+AX	Tables	Liu.decompose	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.decompose
+AX	Tables	Liu.casesOfRows._proof_1_11	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_11
+AX	Tables	Liu.casesOfRows._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_2
+AX	Tables	Liu.casesOfRows._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_3
+AX	Tables	Liu.casesOfRows._proof_1_10	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_10
+AX	Tables	Liu.casesOfRows._proof_1_12	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_12
+AX	Tables	Liu.casesOfRows._proof_1_16	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_16
+AX	Tables	Liu.fromB	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.fromB
+AX	Tables	Liu.casesOfRows._proof_1_23	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_23
+AX	Tables	Liu.fromB._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.fromB._proof_1_3
+AX	Tables	Liu.fromB._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.fromB._proof_1_2
+AX	Tables	Liu.casesOfRows._proof_1_24	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_24
+AX	Tables	Liu.casesOfRows._proof_1_22	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_22
+AX	Tables	Liu.casesOfRows._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_7
+AX	Tables	Liu.casesOfRows._proof_1_17	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_17
+AX	Tables	Liu.casesOfRows._proof_1_20	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_20
+AX	Tables	Liu.fromA	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.fromA
+AX	Tables	Liu.casesOfRows._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_4
+AX	Tables	Liu.Rows	definition	#[]
+REPLAY	Tables	Liu.Rows
+AX	Tables	Liu.casesOfRows._proof_1_15	theorem	#[propext, Quot.sound]
+REPLAY	Tables	Liu.casesOfRows._proof_1_15
+AX	Answer	Liu.sharpRow	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Answer	Liu.sharpRow
+AX	Answer	Liu.Unbounded	definition	#[]
+REPLAY	Answer	Liu.Unbounded
+AX	Answer	Liu.bestOnRows	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Answer	Liu.bestOnRows
+AX	Answer	Liu.sharpRow._proof_1_4	theorem	#[propext, Quot.sound]
+REPLAY	Answer	Liu.sharpRow._proof_1_4
+AX	Answer	Liu.sharpRow._proof_1_9	theorem	#[propext, Quot.sound]
+REPLAY	Answer	Liu.sharpRow._proof_1_9
+AX	Answer	Liu.arbitrarilyLong._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Answer	Liu.arbitrarilyLong._proof_1_1
+AX	Answer	Liu.arbitrarilyLong	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Answer	Liu.arbitrarilyLong
+AX	Answer	Liu.answer	theorem	#[propext, Classical.choice, Quot.sound]
+REPLAY	Answer	Liu.answer
+AX	Answer	Liu.sharpRow._proof_1_6	theorem	#[propext, Quot.sound]
+REPLAY	Answer	Liu.sharpRow._proof_1_6
+AX	Answer	Liu.arbitrarilyLong._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Answer	Liu.arbitrarilyLong._proof_1_2
+AX	Answer	Liu.InRows	definition	#[]
+REPLAY	Answer	Liu.InRows
+AX	Answer	Liu.sharpRow._proof_1_5	theorem	#[propext, Quot.sound]
+REPLAY	Answer	Liu.sharpRow._proof_1_5
+AX	Answer	Liu.Bound	definition	#[]
+REPLAY	Answer	Liu.Bound
+AX	Answer	Liu.sharpRow._proof_1_7	theorem	#[propext, Quot.sound]
+REPLAY	Answer	Liu.sharpRow._proof_1_7
+AX	Answer	Liu.sharpRow._proof_1_1	theorem	#[propext, Quot.sound]
+REPLAY	Answer	Liu.sharpRow._proof_1_1
+AX	Answer	Liu.sharpRow._proof_1_8	theorem	#[propext, Quot.sound]
+REPLAY	Answer	Liu.sharpRow._proof_1_8
+AX	Answer	Liu.sharpRow._proof_1_2	theorem	#[propext, Quot.sound]
+REPLAY	Answer	Liu.sharpRow._proof_1_2
+AX	Answer	Liu.sharpRow._proof_1_3	theorem	#[propext, Quot.sound]
+REPLAY	Answer	Liu.sharpRow._proof_1_3
+PASS modules=11 entries=864 unique=864 copies=0
+internal stderr_bytes=0
+replay exit 0
+SOURCE	public	Game	Liu.unique	[Quot.sound,propext]
+SOURCE	public	Game	Liu.SG.block	[]
+SOURCE	public	Game	Liu.SG.down	[]
+SOURCE	public	Game	Liu.SG.win	[Quot.sound,propext]
+SOURCE	public	Game	Liu.SG.lost	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Game	Liu.shift	[]
+SOURCE	public	Game	Liu.SG.rebuild	[Quot.sound,propext]
+SOURCE	public	Game	Liu.truncate	[Quot.sound,propext]
+SOURCE	public	Game	Liu.cutoff	[Quot.sound,propext]
+SOURCE	public	Game	Liu.fromSub	[]
+SOURCE	public	Game	Liu.forced	[propext]
+SOURCE	public	Game	Liu.first	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Game	Liu.minStep	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.grid0	[propext]
+SOURCE	public	Base	Liu.grid2	[propext]
+SOURCE	public	Base	Liu.Grid.plus	[propext]
+SOURCE	public	Base	Liu.Grid.minus	[propext]
+SOURCE	public	Base	Liu.Grid.gap	[Quot.sound,propext]
+SOURCE	public	Base	Liu.Grid.order	[Quot.sound,propext]
+SOURCE	public	Base	Liu.splitGrid	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.low_iff	[Quot.sound,propext]
+SOURCE	public	Base	Liu.alt	[Quot.sound,propext]
+SOURCE	public	Base	Liu.toggle	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.early	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.beginZ	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.beginN	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.afterB	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.afterC	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.atP	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.hit	[Quot.sound,propext]
+SOURCE	public	Base	Liu.noShort	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.oddStep	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.oddMiss	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.forceEven	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.forceOdd	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.wrap	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Base	Liu.cycleZ	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rigid	Liu.earlyZ	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rigid	Liu.mirror	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rigid	Liu.forceC	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rigid	Liu.shortTail	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rigid	Liu.oddTail	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rigid	Liu.oddCentral	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rigid	Liu.evenTail	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rigid	Liu.evenCentral	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rigid	Liu.oddA	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rigid	Liu.evenA	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rigid	Liu.smallA	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Rigid	Liu.smallB	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Edges	Liu.gap_last	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Edges	Liu.additiveEven	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Edges	Liu.harmonicEarly	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Edges	Liu.runOdd	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Edges	Liu.harmC	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Edges	Liu.harmB	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Angles	Liu.oddPairB	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Angles	Liu.oddPairA	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Angles	Liu.evenPairA	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Angles	Liu.evenPairB	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Angles	Liu.smallPairA	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Angles	Liu.smallPairB	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Band	Liu.leftRoom	[Quot.sound,propext]
+SOURCE	public	Band	Liu.bandLow	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Band	Liu.bandValue	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Band	Liu.bandWin	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Band	Liu.touchIff	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Band	Liu.touchAny	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Band	Liu.bandOne	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Band	Liu.fromPack	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Compress	Liu.leastNat	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Compress	Liu.greatestNat	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Compress	Liu.fiveSize	[Quot.sound,propext]
+SOURCE	public	Compress	Liu.makePack	[Quot.sound,propext]
+SOURCE	public	Compress	Liu.residue	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Compress	Liu.complement	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Compress	Liu.lowDom	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Compress	Liu.highDom	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Compress	Liu.thin	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Compress	Liu.wide	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Compress	Liu.fiveBand	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Main	Liu.periodLarge	[Quot.sound,propext]
+SOURCE	public	Main	Liu.tooClose	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Main	Liu.reduceCases	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Main	Liu.upper	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Sharp	Liu.listLower	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Sharp	Liu.height3	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Sharp	Liu.cyclicPeriod	[propext]
+SOURCE	public	Sharp	Liu.cyclicSG	[Quot.sound,propext]
+SOURCE	public	Sharp	Liu.noEqual	[Quot.sound,propext]
+SOURCE	public	Sharp	Liu.commonCover	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Sharp	Liu.realizes	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Sharp	Liu.seqStart	[propext]
+SOURCE	public	Sharp	Liu.indispensable	[Quot.sound,propext]
+SOURCE	public	Sharp	Liu.minFive	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Sharp	Liu.cardFive	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Sharp	Liu.minThree	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Sharp	Liu.exactPeriod	[Quot.sound,propext]
+SOURCE	public	Sharp	Liu.sharp	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Tables	Liu.gridScale	[propext]
+SOURCE	public	Tables	Liu.scaleRows	[propext]
+SOURCE	public	Tables	Liu.decompose	[Quot.sound,propext]
+SOURCE	public	Tables	Liu.fromA	[Quot.sound,propext]
+SOURCE	public	Tables	Liu.fromB	[Quot.sound,propext]
+SOURCE	public	Tables	Liu.casesOfRows	[Quot.sound,propext]
+SOURCE	public	Tables	Liu.ofPublished	[Quot.sound,propext]
+SOURCE	public	Answer	Liu.sharpRow	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Answer	Liu.bestOnRows	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Answer	Liu.arbitrarilyLong	[Classical.choice,Quot.sound,propext]
+SOURCE	public	Answer	Liu.answer	[Classical.choice,Quot.sound,propext]
+inventory.tsv sha256 340d92ff87bee9b1ebcd1336263bb0f472b38ae13c93a43585be135d6dc35c4c
+REPLAY PASS modules=11 entries=864 unique=864 copies=0 public=109 private=0 theorem_slots=814 generated_rec=0 axioms=Classical.choice,Quot.sound,propext

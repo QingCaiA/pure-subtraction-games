@@ -1,0 +1,289 @@
+{
+  "start": "2026-12-29T03:42:50.113830+00:00",
+  "status": "PASS",
+  "commands": [
+    {
+      "name": "version",
+      "cmd": [
+        "lean.exe",
+        "--version"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 104,
+      "seconds": 0.062
+    },
+    {
+      "name": "Game",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Game.olean",
+        "Game.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.625
+    },
+    {
+      "name": "Base",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Base.olean",
+        "Base.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.531
+    },
+    {
+      "name": "Rigid",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Rigid.olean",
+        "Rigid.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.25
+    },
+    {
+      "name": "Edges",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Edges.olean",
+        "Edges.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.141
+    },
+    {
+      "name": "Angles",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Angles.olean",
+        "Angles.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 3.265
+    },
+    {
+      "name": "Band",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Band.olean",
+        "Band.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.235
+    },
+    {
+      "name": "Compress",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Compress.olean",
+        "Compress.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 2.89
+    },
+    {
+      "name": "Main",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Main.olean",
+        "Main.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.812
+    },
+    {
+      "name": "Sharp",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Sharp.olean",
+        "Sharp.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 4.375
+    },
+    {
+      "name": "Tables",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Tables.olean",
+        "Tables.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.938
+    },
+    {
+      "name": "Answer",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Answer.olean",
+        "Answer.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 0,
+      "seconds": 1.484
+    },
+    {
+      "name": "audit",
+      "cmd": [
+        "lean.exe",
+        "-j1",
+        "-DwarningAsError=true",
+        "Audit.lean"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 33091,
+      "seconds": 1.641
+    },
+    {
+      "name": "replay",
+      "cmd": [
+        "python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "check_replay.py",
+        "Answer",
+        "Game",
+        "Base",
+        "Rigid",
+        "Edges",
+        "Angles",
+        "Band",
+        "Compress",
+        "Main",
+        "Sharp",
+        "Tables",
+        "Answer"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 93108,
+      "seconds": 22.438
+    },
+    {
+      "name": "fresh",
+      "cmd": [
+        "leanchecker.exe",
+        "--fresh",
+        "--verbose",
+        "Answer"
+      ],
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 30,
+      "seconds": 67.703
+    }
+  ],
+  "inputs": {
+    "Game.lean": "c605a3ab6699a74f44ae3015e62393c95da54d6700db122d41799226b68b17f9",
+    "Base.lean": "53fd529127415dc64ac91947493edbda22645e8bd333b32b9c84bc52884a789b",
+    "Rigid.lean": "65fb189be693ce3d1e083fb7466ffa3a41b448e2191abb0d182be76b9b51eb39",
+    "Edges.lean": "fb15934999dd93e8b524eb343a7b4e455921c5e82676a2027d445815a3fa24cd",
+    "Angles.lean": "28e4e97da18f9ca797effb934070969e36f5e175efca1978154dba3a7586a78c",
+    "Band.lean": "962c1debb08c939e51315d1660afefc508408674e45176ce64f8bade7555f740",
+    "Compress.lean": "5590319055f1c9935e1e0fc8aa88538c497fc9ca30536c29ffdbf29be62888e5",
+    "Main.lean": "57532a42f6e64a505db4b6784f50268310bd7d11d71144ea104768e08e8b74ed",
+    "Sharp.lean": "dcb449adffa1b2b87a90767f4fd3af9fd4cf485d5d557a158cc0691e8591b09d",
+    "Tables.lean": "9c9cfeddd5302a9d98c4a45beefeb3519bf5fbe74c270fb43130f48a34241423",
+    "Answer.lean": "10d67a274679d0aad18c705248da5e269b902b8613b39c2a2f012260d5d723b2",
+    "Replay.lean": "3d3fcb1263c3e2daf4c25bf2bc8d765ee5b53d06251266f5fd1b8f96969714c0",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "check_replay.py": "6a852f55b2add853003b7e5a5676fe450c307092bbe98506c322b5873173949a",
+    "verify.py": "eb75a5a2e47e153e66dea512773e861824cef693f7ae7272ca2d54156d15b0bf"
+  },
+  "order": [
+    "Game",
+    "Base",
+    "Rigid",
+    "Edges",
+    "Angles",
+    "Band",
+    "Compress",
+    "Main",
+    "Sharp",
+    "Tables",
+    "Answer"
+  ],
+  "python": "3.11.9",
+  "lean_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "checker_sha256": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853",
+  "objects": {
+    "Game": "390b06fd49d943da01ad9cadb424e59be7a77f9757d0f33b3d0e776dd549727d",
+    "Base": "922dfe91eb2a2be043f8bf2cd767575b5e3a6ee15641d1d64309e53908872537",
+    "Rigid": "998953de0141214f428c62cea9cd485659ee74b7e7f18ae1e5a89c2cd44c12bd",
+    "Edges": "681969a3720c9aeae558a38cc0e94d903df151c85bbe1db1eb05e477ddd98810",
+    "Angles": "40c10ee004a8485cfe9af42d66e5feaa154c9cbce9ec705fb0a54312b4dd77dd",
+    "Band": "0c2592dab7bceb2ec3215167588821c674bef5651c2fef77aad9bba7c865582f",
+    "Compress": "6fddfe6faa860f6798fb12c2e903a6f745515eff1bf879883bb4dcd2f26faa2f",
+    "Main": "2ba0a8ebe60ab3df10e9ab3dd50690198a0998f8b2223193ee192fbf4932bed2",
+    "Sharp": "7a42470fa889e3e39fe46a5a66993c69a691bc487abf099dedb20d88994fde3b",
+    "Tables": "850af7f0b9cb504527f730dcc5fbb0d4d9d6c65e7f318c808efefed43aa1c0db",
+    "Answer": "3916986110173d91a8a00fbb6dea0a79b2dbd99e2f1c8554e0b6df47289b618a"
+  },
+  "public": 109,
+  "private": 0,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "summary": "REPLAY PASS modules=11 entries=864 unique=864 copies=0 public=109 private=0 theorem_slots=814 generated_rec=0 axioms=Classical.choice,Quot.sound,propext",
+  "end": "2026-12-29T03:44:50.619558+00:00"
+}
