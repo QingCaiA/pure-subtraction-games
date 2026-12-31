@@ -1,3 +1,17 @@
+# Pure periods and minimal move sets in subtraction games
+
+[中文](CHINESE.md)
+
+The outcome sequence records wins and losses. The Sprague–Grundy sequence records the full game values. Pure periodicity means repetition starts at heap zero. The two results impose purity on different sequences.
+
+| Study | Result and scope |
+| --- | --- |
+| [Pure outcomes](#base-results) | 13 is the least pure outcome period that can hide a longer Grundy period. |
+| [Pure Grundy sequence](MinimalTables/README.md) | For a purely periodic Grundy sequence in a normal-play one-heap subtraction game, if the shortest representation uses three moves, every inclusion-minimal representation has at most five. The Lean proof of the general bound assumes Manabe’s classification. The sharp examples are formalized independently. |
+
+<details>
+<summary>Study notes, verification scope and version history</summary>
+
 ## [A sharp five-move bound for inclusion-minimal representations of purely periodic subtraction games with shortest size three](MinimalTables/README.md)
 
 纯周期减法博弈中最短表示恰有三步时，包含极小表示至多五步
@@ -8,9 +22,11 @@ OpenAI Codex generated mathematical arguments, Lean code and documentation. Gemi
 
 [Report and source](MinimalTables/README.md) · [Previous snapshot](https://github.com/QingCaiA/pure-subtraction-games/tree/ee22996d4d2c5efa6ed26b24b8861ca049959b54)
 
----
+</details>
 
-# Pure outcome periods in subtraction games
+## Base results
+
+**Pure outcome periods in subtraction games**
 
 **Literature update · 24 December 2026.** [Low, Theorem 1.1](https://arxiv.org/abs/2612.36820v1), subsequently proved equality of eventual outcome and Grundy periods for ordinary games with at most three moves, even with a transient. The boundary 13 here concerns the least win/loss period starting at heap zero that can hide a longer Grundy period. The number of moves is a separate parameter.
 
